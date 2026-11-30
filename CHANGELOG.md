@@ -2,6 +2,24 @@
 
 All notable changes to **awesome-antigravity-tools** are documented in this file.
 
+## [2.2.0] - 2026-12-01
+
+A major ecosystem catalog expansion, curatorial policy hardening, self-contained PyPI wheel distribution, and CI Node 24 modernization release.
+
+### Added
+- **Expanded Curated Catalog (37 → 49 Verified Tools, 100% Healthy, 86,210 Combined Stars)**: Added 12 live-audited Antigravity-exclusive projects discovered via the 2026-11-30 Discovery Radar across 3 categories:
+  - *IDE Extensions & Cockpits (+6)*: `agy-beautify`, `agy-context-dashboard`, `agy-market`, `agy-max`, `agy-tui`, and `antigravity-codex-theme`.
+  - *Platform Fixes & Runtime Patches (+3)*: `antigravity-chinese`, `Antigravity-zh-CN`, and `chuanban-antigravity-theme-patch`.
+  - *Dedicated Gateways, ACP Adapters & Migration Tooling (+3)*: `astrbot_plugin_antigravity_acp`, `opencode-antigravity-acp`, and `paseo-antigravity`.
+- **Self-Contained PyPI Wheel Packaging & Trusted Publishing (`pyproject.toml`, `setup.py`, `MANIFEST.in`, `.github/workflows/publish-pypi.yml`)**: Mapped the packaged module under the dedicated `awesome_antigravity_tools` namespace via `[tool.setuptools.package-dir]` (avoiding top-level `scripts` collisions in shared Python environments), migrated `pyproject.toml` to SPDX `license = "MIT"` + `license-files = ["LICENSE"]` (`setuptools>=77`), and added a fail-fast custom `build_py` hook in `setup.py` that bundles canonical `data/tools.json`, `data/health_snapshot.json`, `data/exclusions.json`, and `docs/llms.txt` into `awesome_antigravity_tools/_bundled/` at wheel build time (keeping editable/git checkouts clean and raising `FileNotFoundError` if any bundled file is missing), paired with `resolve_data_file()` fallback in `scripts/aat_cli.py` and `scripts/mcp_server.py` so `pip install awesome-antigravity-tools` and `uvx --from awesome-antigravity-tools aat-mcp` / `aat stats` run completely standalone outside a git clone; added OIDC Trusted Publishing CI with out-of-repo wheel & namespace smoke testing in `.github/workflows/publish-pypi.yml`.
+- **Expanded Exclusions Ledger (14 → 26 Rejected Repositories)**: Recorded 12 newly audited policy rejections in `data/exclusions.json` across `tos-risk-proxy` (`yuhuan-dev/antigravity-usage-monitor`, `amlyczz/dsh-agy-link`, `aishadiaodeqishui/agy-monitor`, `chaos-03x/dsh-agy`, `yuhxuiao/agy-acp-gateway`, `dannndouglas/dsh-antigravity-acp`, `0DNANCY/agy-claude-style`, `Fanch-hui/agy-lab`, `sshahzaiib/agy-bridge`), `region-bypass` (`vezlin1/antigravity-bypass-russia`, `werdio325-png/antigravity-android`), and `prompt-pack` (`oil-oil/agy-fast-io`).
+
+### Changed
+- **Updated `antigravity-junction-skill-fix` Entry to v2.1.0**: Refreshed bilingual descriptions, exclusivity rationale, tags (`Windows`, `PowerShell`, `NTFS`, `Plugin`), and live release telemetry (`v2.1.0`) to reflect its hybrid dual-mode engine (non-destructive `skills.json` Manifest mode for global `~/.gemini/config/skills` + zero-pollution NTFS HardLink mode with externalized state store for workspace `.agents/skills`).
+- **Hardened Discovery Radar Policy Filters (`scripts/discover_candidates.py`)**: Expanded `REGION_BYPASS_RE` (country-scoped bypasses, SmartDNS, no-VPN, Russian bypass patterns) and `TOS_PROXY_RE` / `has_tos_proxy_risk()` (OAuth harvesting/relay, multi-account pooling, 429 rotation/failover, credential relays) with negative-lookbehind and Google Flow companion guards to prevent false positives on compliant tools (including `flow2api`), backed by new regression tests in `tests/test_tooling.py`, `tests/test_mcp_server.py`, and `tests/test_site_artifacts.py`.
+- **CI Node 24 Modernization (`.github/workflows/discovery-radar.yml`)**: Upgraded artifact upload action from `actions/upload-artifact@v4` to `actions/upload-artifact@v7` across workflows (`publish-pypi.yml` also uses `actions/checkout@v7`, `actions/setup-python@v7`, `actions/upload-artifact@v7`, and `actions/download-artifact@v8`).
+- **Advisor Skill & Release Metadata**: Bumped `plugin.json`, `pyproject.toml`, and `scripts/mcp_server.py` (`SERVER_INFO`) to `2.2.0`; updated `README.md`/`README.zh-CN.md` (via `scripts/generate_docs.py`), `skills/antigravity-tools-advisor/SKILL.md`, and `AGENTS.md` with PyPI/`uvx` usage and expanded problem-to-tool routing.
+
 ## [2.1.0] - 2026-11-27
 
 A major ecosystem expansion, native MCP distribution upgrade, and curatorial hardening release across the catalog, CLI, discovery radar, and static web explorer.

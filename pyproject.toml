@@ -1,19 +1,20 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "awesome-antigravity-tools"
-version = "2.1.0"
+version = "2.2.0"
 description = "Schema-validated catalog, health telemetry engine, CLI, and static web explorer for 100% Google Antigravity-exclusive engineering tools."
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = []
 
 [project.scripts]
-aat = "scripts.aat_cli:main"
-aat-mcp = "scripts.mcp_server:main"
+aat = "awesome_antigravity_tools.aat_cli:main"
+aat-mcp = "awesome_antigravity_tools.mcp_server:main"
 
 [project.urls]
 Homepage = "https://wllzhang.github.io/awesome-antigravity-tools/"
@@ -21,7 +22,10 @@ Repository = "https://github.com/wllzhang/awesome-antigravity-tools"
 Issues = "https://github.com/wllzhang/awesome-antigravity-tools/issues"
 
 [tool.setuptools]
-packages = ["scripts"]
+packages = ["awesome_antigravity_tools"]
+
+[tool.setuptools.package-dir]
+awesome_antigravity_tools = "scripts"
 
 [tool.ruff]
 line-length = 120

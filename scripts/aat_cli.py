@@ -18,6 +18,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import importlib
 import json
 import math
 import os
@@ -33,12 +34,37 @@ from typing import Any
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent
-DEFAULT_CATALOG = REPO_ROOT / "data" / "tools.json"
-DEFAULT_SNAPSHOT = REPO_ROOT / "data" / "health_snapshot.json"
-DEFAULT_EXCLUSIONS = REPO_ROOT / "data" / "exclusions.json"
+BUNDLED_DIR = SCRIPT_DIR / "_bundled"
 
-if str(SCRIPT_DIR) not in sys.path:
-    sys.path.insert(0, str(SCRIPT_DIR))
+
+def resolve_data_file(
+    repo_rel_path: str | Path,
+    bundled_name: str,
+    *,
+    repo_root: Path = REPO_ROOT,
+    bundled_dir: Path = BUNDLED_DIR,
+) -> Path:
+    """Prefer repo-root data/docs files when present; fall back to wheel-bundled copies."""
+    repo_candidate = Path(repo_root) / repo_rel_path
+    if repo_candidate.is_file():
+        return repo_candidate
+    bundled_candidate = Path(bundled_dir) / bundled_name
+    if bundled_candidate.is_file():
+        return bundled_candidate
+    return repo_candidate
+
+
+DEFAULT_CATALOG = resolve_data_file("data/tools.json", "tools.json")
+DEFAULT_SNAPSHOT = resolve_data_file("data/health_snapshot.json", "health_snapshot.json")
+DEFAULT_EXCLUSIONS = resolve_data_file("data/exclusions.json", "exclusions.json")
+
+
+def _import_sibling(module_name: str) -> Any:
+    if __package__:
+        return importlib.import_module(f".{module_name}", __package__)
+    if str(SCRIPT_DIR) not in sys.path:
+        sys.path.insert(0, str(SCRIPT_DIR))
+    return importlib.import_module(module_name)
 
 
 def load_catalog_and_health(
@@ -542,7 +568,7 @@ def _save_validated_catalog(
     sync_docs: bool,
     success_message: str,
 ) -> int:
-    import validate_catalog
+    validate_catalog = _import_sibling("validate_catalog")
 
     catalog = validate_catalog.sort_catalog_tools(catalog)
     errors, warnings = validate_catalog.validate_catalog_data(catalog)
@@ -894,11 +920,11 @@ def cmd_doctor(args: argparse.Namespace) -> int:
 
 
 def sync_all_derived_artifacts(catalog_path: Path, snapshot_path: Path) -> int:
-    import build_site
-    import export_catalog
-    import generate_badges
-    import generate_docs
-    import validate_catalog
+    build_site = _import_sibling("build_site")
+    export_catalog = _import_sibling("export_catalog")
+    generate_badges = _import_sibling("generate_badges")
+    generate_docs = _import_sibling("generate_docs")
+    validate_catalog = _import_sibling("validate_catalog")
 
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     catalog = validate_catalog.sort_catalog_tools(catalog)
@@ -940,10 +966,10 @@ def sync_all_derived_artifacts(catalog_path: Path, snapshot_path: Path) -> int:
 
 
 def cmd_verify(args: argparse.Namespace) -> int:
-    import build_site
-    import export_catalog
-    import generate_badges
-    import validate_catalog
+    build_site = _import_sibling("build_site")
+    export_catalog = _import_sibling("export_catalog")
+    generate_badges = _import_sibling("generate_badges")
+    validate_catalog = _import_sibling("validate_catalog")
 
     argv = ["--catalog", str(args.catalog)]
     if args.check_sync:
@@ -1051,7 +1077,18 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def _reconfigure_utf8(stream: Any) -> None:
+    reconfig = getattr(stream, "reconfigure", None)
+    if callable(reconfig):
+        try:
+            reconfig(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+
+
 def main(argv: list[str] | None = None) -> int:
+    _reconfigure_utf8(sys.stdout)
+    _reconfigure_utf8(sys.stderr)
     parser = build_parser()
     args = parser.parse_args(argv)
     if args.command == "list":

@@ -18,22 +18,8 @@ from typing import Any, Callable, TextIO
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-
-
-def _resolve_repo_root() -> Path:
-    candidate = SCRIPT_DIR.parent
-    if (candidate / "data" / "tools.json").exists():
-        return candidate
-    cwd_candidate = Path.cwd()
-    if (cwd_candidate / "data" / "tools.json").exists():
-        return cwd_candidate
-    return candidate
-
-
-REPO_ROOT = _resolve_repo_root()
-DEFAULT_CATALOG = REPO_ROOT / "data" / "tools.json"
-DEFAULT_SNAPSHOT = REPO_ROOT / "data" / "health_snapshot.json"
-DEFAULT_LLMS = REPO_ROOT / "docs" / "llms.txt"
+REPO_ROOT = SCRIPT_DIR.parent
+BUNDLED_DIR = SCRIPT_DIR / "_bundled"
 
 try:
     from . import aat_cli
@@ -43,9 +29,30 @@ except ImportError:
     import aat_cli
 
 
+def resolve_data_file(
+    repo_rel_path: str | Path,
+    bundled_name: str,
+    *,
+    repo_root: Path = REPO_ROOT,
+    bundled_dir: Path = BUNDLED_DIR,
+) -> Path:
+    """Prefer repo-root data/docs files when present; fall back to wheel-bundled copies."""
+    return aat_cli.resolve_data_file(
+        repo_rel_path,
+        bundled_name,
+        repo_root=repo_root,
+        bundled_dir=bundled_dir,
+    )
+
+
+DEFAULT_CATALOG = resolve_data_file("data/tools.json", "tools.json")
+DEFAULT_SNAPSHOT = resolve_data_file("data/health_snapshot.json", "health_snapshot.json")
+DEFAULT_LLMS = resolve_data_file("docs/llms.txt", "llms.txt")
+
+
 SERVER_INFO = {
     "name": "awesome-antigravity-tools",
-    "version": "2.1.0",
+    "version": "2.2.0",
 }
 SUPPORTED_PROTOCOLS = {"2024-11-05", "2025-03-26", "2025-06-18"}
 

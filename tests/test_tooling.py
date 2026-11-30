@@ -509,6 +509,158 @@ class TestBadgesAndDiscovery(unittest.TestCase):
         )
         self.assertEqual(filtered, [])
 
+    def test_discovery_tightened_policy_true_positives_and_true_negatives(self):
+        region_true_positives = [
+            (
+                "antigravity-bypass-russia",
+                "Google Antigravity & Gemini bypass in Russia (Windows & macOS, No VPN, SmartDNS NRPT & SIMD binary patcher)",
+            ),
+            (
+                "antigravity-bypass-russia",
+                "Desktop helper utility for Google Antigravity.",
+            ),
+            (
+                "antigravity-smartdns-helper",
+                "SmartDNS NRPT launcher for Google Antigravity.",
+            ),
+            (
+                "antigravity-novpn",
+                "Google Antigravity patcher for restricted users (No VPN).",
+            ),
+            (
+                "antigravity-unlocker",
+                "Google Antigravity bypass in Belarus for desktop.",
+            ),
+        ]
+        for name, desc in region_true_positives:
+            score, reasons = discover_candidates.score_candidate(
+                {
+                    "name": name,
+                    "description": desc,
+                    "language": "C++",
+                    "stargazers_count": 300,
+                    "license": {"spdx_id": "MIT"},
+                }
+            )
+            self.assertIn("penalty:region-bypass", reasons, f"Missed region bypass: {name} | {desc}")
+            self.assertLess(score, 55, f"Region bypass score too high ({score}): {name} | {desc}")
+
+        tos_true_positives = [
+            (
+                "dsh-agy",
+                "OAuth auth + model access plugin for Antigravity with multi-account pool, 429 rotation.",
+            ),
+            (
+                "agy-oauth-pool",
+                "Google Antigravity multi-account pool for shared inference traffic.",
+            ),
+            (
+                "antigravity-429-rotator",
+                "Automatic 429 rotation proxy for Google Antigravity requests.",
+            ),
+            (
+                "agy-cred-relay",
+                "Credential-relay proxy forwarding Antigravity sessions to third-party clients.",
+            ),
+            (
+                "antigravity-model-auth",
+                "OAuth auth + model access plugin for external agents.",
+            ),
+            (
+                "flow-antigravity-pool",
+                "Google Flow and Antigravity multi-account pool with 429 failover.",
+            ),
+            (
+                "google-flow-oauth-relay",
+                "OAuth token relay for Google Flow accounts.",
+            ),
+        ]
+        for name, desc in tos_true_positives:
+            score, reasons = discover_candidates.score_candidate(
+                {
+                    "name": name,
+                    "description": desc,
+                    "language": "TypeScript",
+                    "stargazers_count": 400,
+                    "license": {"spdx_id": "MIT"},
+                }
+            )
+            self.assertIn("penalty:tos-proxy-risk", reasons, f"Missed ToS proxy risk: {name} | {desc}")
+            self.assertLess(score, 55, f"ToS proxy score too high ({score}): {name} | {desc}")
+
+        flow_score, flow_reasons = discover_candidates.score_candidate(
+            {
+                "name": "flow2api",
+                "description": "OpenAI and Gemini compatible API gateway for Google Flow (Veo 3.1, Nano Banana, and Omni) featuring multi-account pooling, automatic cookie refresh, and proxy support.",
+                "language": "Python",
+                "stargazers_count": 3200,
+                "license": {"spdx_id": "MIT"},
+            }
+        )
+        self.assertNotIn("penalty:tos-proxy-risk", flow_reasons, f"False positive tos-proxy-risk on flow2api: {flow_reasons}")
+        self.assertGreaterEqual(flow_score, 60)
+
+        legitimate_tools = [
+            (
+                "antigravity-proxy",
+                "Transparent Windows DLL-injection proxy utility that routes Antigravity process traffic through SOCKS5/HTTP proxies without requiring TUN mode.",
+                "C++",
+            ),
+            (
+                "liftgate",
+                "Run Antigravity as a local OpenAI Responses and Anthropic Messages gateway via official agy acp over stdio with native GPUI desktop and TUI controls (no account pool).",
+                "Rust",
+            ),
+            (
+                "agy-gyro",
+                "High-performance Rust local Antigravity Enterprise Gateway (genai wire protocol), transient HTTP 429/5xx retry proxy, and live token usage monitor.",
+                "Rust",
+            ),
+            (
+                "ACP-Ant",
+                "OpenAI and Anthropic compatible API server bridging Google's official Antigravity CLI over ACP with per-account proxy and tool-calling support.",
+                "Python",
+            ),
+            (
+                "paseo-agy-acp",
+                "Apache-2.0 Paseo provider powered by the official agy acp kernel enabling dual Antigravity Pro account coexistence, mode mapping, admission queuing, and skill discovery.",
+                "TypeScript",
+            ),
+            (
+                "pi-antigravity-acp-provider",
+                "First-class Agent Client Protocol (agy acp) provider extension bridging Google Antigravity CLI sessions without reverse-engineered OAuth.",
+                "TypeScript",
+            ),
+            (
+                "agy-auth",
+                "Lightweight Go CLI utility for fast multi-account profile management and credential switching across Google Antigravity CLI (agy) and Desktop.",
+                "Go",
+            ),
+            (
+                "agy-switch",
+                "Cross-platform Tauri desktop app, tray widget, and CLI synchronizing Antigravity accounts, quota-based smart switching, and token analytics.",
+                "Rust",
+            ),
+            (
+                "paragravity",
+                "Non-invasive parallel multi-account and isolated sandbox instance manager for Google Antigravity.",
+                "Python",
+            ),
+        ]
+        for name, desc, lang in legitimate_tools:
+            score, reasons = discover_candidates.score_candidate(
+                {
+                    "name": name,
+                    "description": desc,
+                    "language": lang,
+                    "stargazers_count": 200,
+                    "license": {"spdx_id": "MIT"},
+                }
+            )
+            self.assertNotIn("penalty:region-bypass", reasons, f"False positive region-bypass on {name}")
+            self.assertNotIn("penalty:tos-proxy-risk", reasons, f"False positive tos-proxy-risk on {name}")
+            self.assertGreaterEqual(score, 60, f"Legitimate tool scored too low ({score}): {name} {reasons}")
+
 
 class TestCliAndSubmissionParser(unittest.TestCase):
     def test_cli_search_stats_and_add(self):
@@ -641,12 +793,17 @@ CLI, Hooks
         )
         self.assertEqual(rc_too_many, 1)
 
-        # Stopword & substring guard: "i need a theme" should rank obsidian-prism, and "workflow" must not trigger "flow"
+        # Stopword & substring guard: "i need a theme" should rank dedicated theme tools (including obsidian-prism),
+        # never match single-letter "tag:i", and "workflow" must not trigger "flow"
         catalog_obj, health_map, cat_map, enriched = aat_cli.load_enriched_catalog(real_cat, real_snap)
         _ = catalog_obj, health_map, cat_map
         theme_recs = aat_cli.recommend_tools(enriched, "i need a theme", limit=3)
-        self.assertEqual(theme_recs[0]["id"], "obsidian-prism")
-        self.assertNotIn("tag:i", theme_recs[0]["match_reasons"])
+        self.assertIn(
+            theme_recs[0]["id"],
+            {"antigravity-codex-theme", "chuanban-antigravity-theme-patch", "obsidian-prism"},
+        )
+        self.assertIn("obsidian-prism", [r["id"] for r in theme_recs])
+        self.assertTrue(all("tag:i" not in r["match_reasons"] for r in theme_recs))
 
         wf_recs = aat_cli.recommend_tools(enriched, "workflow", limit=5)
         self.assertTrue(all("syn-name:flow" not in r["match_reasons"] for r in wf_recs))
@@ -991,6 +1148,71 @@ ACP, CLI
             finally:
                 discover_candidates.search_github_repos = orig_search
                 sys.argv = orig_argv
+
+
+    def test_packaging_metadata_and_fail_fast_bundled_targets(self):
+        import tomllib
+        import types
+
+        pyproject = tomllib.loads((REPO_ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        self.assertIn("setuptools>=77", pyproject["build-system"]["requires"])
+        self.assertEqual(pyproject["project"]["license"], "MIT")
+        self.assertEqual(pyproject["project"]["license-files"], ["LICENSE"])
+        self.assertEqual(
+            pyproject["project"]["scripts"],
+            {
+                "aat": "awesome_antigravity_tools.aat_cli:main",
+                "aat-mcp": "awesome_antigravity_tools.mcp_server:main",
+            },
+        )
+        self.assertEqual(pyproject["tool"]["setuptools"]["packages"], ["awesome_antigravity_tools"])
+        self.assertEqual(
+            pyproject["tool"]["setuptools"]["package-dir"],
+            {"awesome_antigravity_tools": "scripts"},
+        )
+
+        # Load setup.py with lightweight stub setuptools modules so this test stays 100% stdlib-only
+        fake_setuptools = types.ModuleType("setuptools")
+        fake_setuptools.setup = lambda **kwargs: None  # type: ignore[attr-defined]
+        fake_cmd = types.ModuleType("setuptools.command")
+        fake_build_py_mod = types.ModuleType("setuptools.command.build_py")
+
+        class _StubBuildPy:
+            def run(self) -> None:
+                pass
+
+            def get_outputs(self, include_bytecode: int = 1) -> list[str]:
+                return []
+
+        fake_build_py_mod.build_py = _StubBuildPy  # type: ignore[attr-defined]
+
+        with mock.patch.dict(
+            sys.modules,
+            {
+                "setuptools": fake_setuptools,
+                "setuptools.command": fake_cmd,
+                "setuptools.command.build_py": fake_build_py_mod,
+            },
+        ):
+            spec = importlib.util.spec_from_file_location("aat_setup_test", REPO_ROOT / "setup.py")
+            assert spec and spec.loader
+            setup_mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(setup_mod)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            build_lib = Path(tmp) / "build_lib"
+            pairs = setup_mod.resolve_bundled_targets(REPO_ROOT, build_lib)
+            self.assertEqual(len(pairs), len(setup_mod.BUNDLED_FILES))
+            for src, dst in pairs:
+                self.assertTrue(src.is_file())
+                self.assertEqual(dst.parent, build_lib / "awesome_antigravity_tools" / "_bundled")
+
+            incomplete_root = Path(tmp) / "incomplete_sdist"
+            (incomplete_root / "data").mkdir(parents=True)
+            (incomplete_root / "data" / "tools.json").write_text("{}", encoding="utf-8")
+            with self.assertRaises(FileNotFoundError) as ctx:
+                setup_mod.resolve_bundled_targets(incomplete_root, build_lib)
+            self.assertIn("llms.txt", str(ctx.exception))
 
 
 if __name__ == "__main__":

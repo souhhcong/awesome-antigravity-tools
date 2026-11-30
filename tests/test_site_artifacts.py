@@ -182,7 +182,7 @@ class TestSiteArtifacts(unittest.TestCase):
             "discovery_radar.md",
             "discovery_commands.sh",
             "GITHUB_STEP_SUMMARY",
-            "actions/upload-artifact@v4",
+            "actions/upload-artifact@v7",
             "retention-days: 14",
         ):
             self.assertIn(expected, wf_text)
@@ -190,6 +190,43 @@ class TestSiteArtifacts(unittest.TestCase):
         for line in wf_text.splitlines():
             if "${{ inputs." in line:
                 self.assertRegex(line, r"^\s*[A-Z0-9_]+:\s*\$\{\{\s*inputs\.")
+
+    def test_publish_pypi_workflow_invariants(self):
+        wf_path = REPO_ROOT / ".github" / "workflows" / "publish-pypi.yml"
+        self.assertTrue(wf_path.exists())
+        wf_text = wf_path.read_text(encoding="utf-8")
+        for expected in (
+            "release:",
+            "types: [published]",
+            "workflow_dispatch:",
+            "actions/checkout@v7",
+            "actions/setup-python@v7",
+            "python -m build",
+            "cd /tmp",
+            "aat stats --json",
+            "aat doctor --json",
+            "aat-mcp",
+            "--self-test",
+            "import awesome_antigravity_tools",
+            'find_spec("scripts") is None',
+            "actions/upload-artifact@v7",
+            "github.event_name == 'release'",
+            "needs: build-and-verify",
+            "name: pypi",
+            "id-token: write",
+            "actions/download-artifact@v8",
+            "pypa/gh-action-pypi-publish@release/v1",
+        ):
+            self.assertIn(expected, wf_text)
+        for forbidden in (
+            "PYPI_API_TOKEN",
+            "TWINE_PASSWORD",
+            "pypi-AgEI",
+            "secrets.PYPI",
+            "password:",
+            "actions/upload-artifact@v4",
+        ):
+            self.assertNotIn(forbidden, wf_text)
 
 
 if __name__ == "__main__":

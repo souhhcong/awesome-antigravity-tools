@@ -77,14 +77,66 @@ PROMPT_DUMP_RE = re.compile(
 )
 
 REGION_BYPASS_RE = re.compile(
-    r"(?:\b(?:region|geo(?:graphic)?|eligibility|restriction|403)\b[^.\n]{0,30}\bbypass\b|\bbypass\b[^.\n]{0,30}\b(?:region|geo(?:graphic)?|restriction|sanctions?)\b|\bregion[-_\s]?lock(?:ed)?\b|\bsanctions?\b|без\s+vpn|обход\s+ошибки|регион-блок)",
+    r"(?:"
+    r"\b(?:region|geo(?:graphic)?|country|countries|eligibility|restriction|403|unavailable)\b[^.\n]{0,30}\bbypass\b"
+    r"|\bbypass\b[^.\n]{0,30}\b(?:region|geo(?:graphic)?|country|countries|restriction|sanctions?|unavailable)\b"
+    r"|\b(?:bypass|unblock)[-_\s]+(?:(?:in|for)[-_\s]+)?(?:russia|ru|belarus|iran|china|cn|hong[-_\s]?kong|hk|cuba|syria|crimea|venezuela|north[-_\s]?korea|myanmar|cis)\b"
+    r"|\b(?:russia|belarus|iran|china|hong[-_\s]?kong|cuba|syria|crimea|venezuela|north[-_\s]?korea|myanmar)\b[^.\n]{0,30}\b(?:bypass|unblock)\b"
+    r"|(?<!proxy\s)(?<!cache\s)\bbypass\s+in\s+(?!memory\b|process\b|windows\b|macos\b|linux\b|code\b|cli\b|ide\b|vscode\b|vs\s+code\b|docker\b)[a-z]{3,}\b"
+    r"|\b(?:region|geo)[-_\s]?(?:lock(?:ed)?|block(?:ed|ing)?|restrict(?:ed|ion)?|bypass|unblock)\b"
+    r"|\bsmart[-_\s]?dns\b"
+    r"|\bno[-_\s]?vpn\b"
+    r"|\bsanctions?\b"
+    r"|без\s+vpn|обход\s+(?:ошибки|блокировк\w*|ограничен\w*|регион\w*)|регион[-_\s]?блок"
+    r")",
     re.IGNORECASE,
 )
 
 TOS_PROXY_RE = re.compile(
-    r"(?:\b(?:free|unlimited)\s+(?:claude|anthropic|api)\b|\b(?:extract|harvest|pool|bypass|share|rotat)\w*[^.\n]{0,30}\brate\s*limits?\b|\breverse[- ]engineered\s+oauth\b|\boauth\s+(?:extraction|relay|bridge)\b|\boauth\s+(?:credential|token)\s+extraction\b|\bclaude[-_\s]proxy\b|\bimpersonat)",
+    r"(?:"
+    r"\b(?:free|unlimited)\s+(?:claude|anthropic|api)\b"
+    r"|\b(?:extract|harvest|pool|bypass|share|rotat)\w*[^.\n]{0,30}\brate\s*limits?\b"
+    r"|(?<!without\s)(?<!no\s)(?<!zero\s)\breverse[- ]engineered\s+oauth\b"
+    r"|\boauth[-_\s]+(?:extraction|relay|bridge|harvest\w*)\b"
+    r"|\boauth[-_\s]+(?:credential|token)[-_\s]+(?:extraction|relay|harvest\w*|pool(?:ing|s)?)\b"
+    r"|\boauth\b[^.\n]{0,30}\bmodel\s+access\b"
+    r"|(?<!without\s)(?<!no\s)(?<!zero\s)\b(?:oauth|token|credential)[-_\s]+pool(?:ing|s)?\b"
+    r"|\b(?:http\s*)?429[-_\s]+(?:auto[-_\s]?)?(?:rotat\w*|failover|account[-_\s]+(?:rotat\w*|switch\w*|failover)|pool\w*)\b"
+    r"|\brotat(?:e|ing|ion)\b[^.\n]{0,25}\b(?:on\s+429|429|accounts?|tokens?|credentials?|quotas?)\b"
+    r"|\b(?:account|token|credential|quota)[-_\s]+rotat(?:e|ing|ion)\b"
+    r"|\b(?:credential|token)[-_\s]+(?:relay|bridge|proxy|harvest\w*|extract\w*)\b"
+    r"|\bclaude[-_\s]proxy\b"
+    r"|\bimpersonat"
+    r")",
     re.IGNORECASE,
 )
+
+ACCOUNT_POOL_RE = re.compile(
+    r"(?<!without\s)(?<!no\s)(?<!zero\s)\b(?:multi[-_\s]?account|account)[-_\s]+pool(?:ing|s)?\b",
+    re.IGNORECASE,
+)
+
+GOOGLE_FLOW_COMPANION_RE = re.compile(
+    r"\b(?:google\s+flow|flow2api)\b",
+    re.IGNORECASE,
+)
+
+ANTIGRAVITY_MENTION_RE = re.compile(
+    r"\b(?:antigravity|agy)\b",
+    re.IGNORECASE,
+)
+
+
+def has_tos_proxy_risk(name: str, desc: str) -> bool:
+    """Return True if repo name/description exhibits Antigravity OAuth/ToS-proxy signals."""
+    haystack = f"{name} {desc}"
+    if TOS_PROXY_RE.search(haystack):
+        return True
+    if ACCOUNT_POOL_RE.search(haystack):
+        if GOOGLE_FLOW_COMPANION_RE.search(haystack) and not ANTIGRAVITY_MENTION_RE.search(haystack):
+            return False
+        return True
+    return False
 
 
 def get_token(use_gh_cli: bool = False) -> str:
@@ -186,7 +238,7 @@ def score_candidate(repo_obj: dict[str, Any]) -> tuple[int, list[str]]:
         score -= 45
         reasons.append("penalty:region-bypass")
 
-    if TOS_PROXY_RE.search(f"{name} {desc}"):
+    if has_tos_proxy_risk(name, desc):
         score -= 50
         reasons.append("penalty:tos-proxy-risk")
 

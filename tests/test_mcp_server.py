@@ -272,6 +272,60 @@ class TestMcpServer(unittest.TestCase):
 
         self.assertEqual(mcp_server.main(["--self-test"]), 0)
 
+    def test_bundled_data_fallback_resolution(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "fake_site_packages"
+            bundled = root / "awesome_antigravity_tools" / "_bundled"
+            bundled.mkdir(parents=True)
+
+            # Copy minimal valid data into the temp bundled directory (no repo data/ exists under root)
+            real_tools = (REPO_ROOT / "data" / "tools.json").read_text(encoding="utf-8")
+            real_snap = (REPO_ROOT / "data" / "health_snapshot.json").read_text(encoding="utf-8")
+            real_excl = (REPO_ROOT / "data" / "exclusions.json").read_text(encoding="utf-8")
+            real_llms = (REPO_ROOT / "docs" / "llms.txt").read_text(encoding="utf-8")
+
+            (bundled / "tools.json").write_text(real_tools, encoding="utf-8")
+            (bundled / "health_snapshot.json").write_text(real_snap, encoding="utf-8")
+            (bundled / "exclusions.json").write_text(real_excl, encoding="utf-8")
+            (bundled / "llms.txt").write_text(real_llms, encoding="utf-8")
+
+            # Without repo files, resolver falls back to bundled dir
+            cat_fb = mcp_server.aat_cli.resolve_data_file(
+                "data/tools.json", "tools.json", repo_root=root, bundled_dir=bundled
+            )
+            snap_fb = mcp_server.aat_cli.resolve_data_file(
+                "data/health_snapshot.json", "health_snapshot.json", repo_root=root, bundled_dir=bundled
+            )
+            excl_fb = mcp_server.aat_cli.resolve_data_file(
+                "data/exclusions.json", "exclusions.json", repo_root=root, bundled_dir=bundled
+            )
+            llms_fb = mcp_server.resolve_data_file(
+                "docs/llms.txt", "llms.txt", repo_root=root, bundled_dir=bundled
+            )
+            self.assertEqual(cat_fb, bundled / "tools.json")
+            self.assertEqual(snap_fb, bundled / "health_snapshot.json")
+            self.assertEqual(excl_fb, bundled / "exclusions.json")
+            self.assertEqual(llms_fb, bundled / "llms.txt")
+
+            # MCP server works end-to-end against bundled fallback paths
+            srv = mcp_server.McpCatalogServer(catalog_path=cat_fb, snapshot_path=snap_fb, llms_path=llms_fb)
+            self.assertEqual(mcp_server.run_self_test(srv), 0)
+
+            # When repo-root file exists, resolver prefers repo-root over bundled copy
+            repo_data = root / "data"
+            repo_data.mkdir(parents=True)
+            (repo_data / "tools.json").write_text(real_tools, encoding="utf-8")
+            preferred = mcp_server.aat_cli.resolve_data_file(
+                "data/tools.json", "tools.json", repo_root=root, bundled_dir=bundled
+            )
+            self.assertEqual(preferred, repo_data / "tools.json")
+
+            # When neither exists, returns predictable repo-root candidate path
+            missing = mcp_server.resolve_data_file(
+                "docs/missing.txt", "missing.txt", repo_root=root, bundled_dir=bundled
+            )
+            self.assertEqual(missing, root / "docs" / "missing.txt")
+
 
 if __name__ == "__main__":
     unittest.main()

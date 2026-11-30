@@ -9,6 +9,7 @@ exclusivity quality gates, and optionally enforces README synchronization.
 from __future__ import annotations
 
 import argparse
+import importlib
 import json
 import re
 import sys
@@ -454,8 +455,11 @@ def main() -> int:
 
     sync_ok = True
     if args.check_sync and not errors:
-        sys.path.insert(0, str(Path(__file__).resolve().parent))
-        import generate_docs
+        if __package__:
+            generate_docs = importlib.import_module(".generate_docs", __package__)
+        else:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import generate_docs
 
         snapshot = generate_docs.load_json(generate_docs.DEFAULT_SNAPSHOT)
         ok_en = generate_docs.write_or_check(

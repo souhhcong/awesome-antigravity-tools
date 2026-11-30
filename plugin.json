@@ -3,7 +3,7 @@
   "displayName": "Awesome Antigravity Tools Advisor",
   "description": "Schema-validated catalog and advisor for 100% Google Antigravity-exclusive IDE extensions, runtime hotfixes, official CLI/SDKs, and ACP gateways.",
   "logo": "assets/logo.svg",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "author": {
     "name": "wllzhang",
     "url": "https://github.com/wllzhang"

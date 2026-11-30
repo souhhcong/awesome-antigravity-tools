@@ -21,4 +21,6 @@ __pycache__/
 .pytest_cache/
 .venv/
 *.egg-info/
+scripts/_bundled/
+awesome_antigravity_tools/_bundled/
 issue_body.md

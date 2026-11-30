@@ -4,7 +4,7 @@
   "name": "Awesome Antigravity Tools",
   "description": "Strictly curated directory of 100% Google Antigravity-exclusive engineering tools, IDE extensions, runtime hotfixes, and ACP gateways.",
   "url": "https://github.com/wllzhang/awesome-antigravity-tools",
-  "numberOfItems": 37,
+  "numberOfItems": 49,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -63,6 +63,19 @@
       "position": 5,
       "item": {
         "@type": "SoftwareApplication",
+        "name": "agy-beautify",
+        "url": "https://github.com/hongyanmo/agy-beautify",
+        "applicationCategory": "IDE Extensions & Cockpits",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "Modular Antigravity 2.0 plugin offering 12 toggleable modules: Liquid Glass/light/dark themes, dual-layer plugin conflict detection, Token/USD/TTFT call-log monitor, Office preview, auto-compact, and no-TUN system proxy launcher.",
+        "keywords": "Desktop, Theme, Plugin, Telemetry, Proxy"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "SoftwareApplication",
         "name": "agy-capsule",
         "url": "https://github.com/Lumidarin/agy-capsule",
         "applicationCategory": "IDE Extensions & Cockpits",
@@ -73,7 +86,20 @@
     },
     {
       "@type": "ListItem",
-      "position": 6,
+      "position": 7,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "agy-context-dashboard",
+        "url": "https://github.com/wycocoyu/agy-context-dashboard",
+        "applicationCategory": "IDE Extensions & Cockpits",
+        "operatingSystem": "Windows, macOS, Linux, Antigravity IDE",
+        "description": "Antigravity Desktop 2.0, IDE, and CLI dashboard displaying 8-category context breakdown, token throughput, cache hit rate, 5-hour/weekly quotas, and optional non-invasive Chinese UI localization.",
+        "keywords": "Desktop, Context, Quota, Localization, Plugin"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-hud",
@@ -86,7 +112,33 @@
     },
     {
       "@type": "ListItem",
-      "position": 7,
+      "position": 9,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "agy-market",
+        "url": "https://github.com/azwosile/agy-market",
+        "applicationCategory": "IDE Extensions & Cockpits",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "Community plugin marketplace Sidebar panel and lock-safe installer for Google Antigravity with SHA-256 verification, GitHub URL preflight, and batch updates.",
+        "keywords": "Desktop, Plugin, Marketplace, Sidecar, CLI"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "agy-max",
+        "url": "https://github.com/wangbingnan136/agy-max",
+        "applicationCategory": "IDE Extensions & Cockpits",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "Modular Antigravity 2.0 plugin (macOS-tested; Win/Linux untested) combining agy-fast acceleration, 53-week token telemetry, dual-ring quota gauges, multilingual UI, Prism optics, SSH remote projects, and keyring switching.",
+        "keywords": "Desktop, Plugin, Telemetry, Quota, SSH"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-meme",
@@ -99,7 +151,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 8,
+      "position": 12,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-powerline",
@@ -112,7 +164,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 9,
+      "position": 13,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-powertools",
@@ -125,7 +177,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 10,
+      "position": 14,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-switch",
@@ -138,7 +190,33 @@
     },
     {
       "@type": "ListItem",
-      "position": 11,
+      "position": 15,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "agy-tui",
+        "url": "https://github.com/jswysnemc/agy-tui",
+        "applicationCategory": "IDE Extensions & Cockpits",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "Rust terminal TUI frontend for the official agy acp CLI featuring update_steps tracking, ask_question drawers, transcript.jsonl subagent monitoring, and theme customization.",
+        "keywords": "Rust, TUI, ACP, Terminal, CLI"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "antigravity-codex-theme",
+        "url": "https://github.com/nkjDSLcvanv/antigravity-codex-theme",
+        "applicationCategory": "IDE Extensions & Cockpits",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "Desktop 2.0 enhancement plugin for Google Antigravity adding Codex light/dark themes, local SFNT font selection, 5h/7d quota HUD, 2,100+ Chinese UI translations, and live session telemetry via CDP.",
+        "keywords": "Desktop, Theme, Localization, Quota, CDP"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-context-viewer",
@@ -151,7 +229,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 12,
+      "position": 18,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-Manager",
@@ -164,7 +242,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 13,
+      "position": 19,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-panel",
@@ -177,7 +255,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 14,
+      "position": 20,
       "item": {
         "@type": "SoftwareApplication",
         "name": "AntigravityManager",
@@ -190,7 +268,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 15,
+      "position": 21,
       "item": {
         "@type": "SoftwareApplication",
         "name": "obsidian-prism",
@@ -203,7 +281,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 16,
+      "position": 22,
       "item": {
         "@type": "SoftwareApplication",
         "name": "paragravity",
@@ -216,7 +294,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 17,
+      "position": 23,
       "item": {
         "@type": "SoftwareApplication",
         "name": "vscode-antigravity-cockpit",
@@ -229,7 +307,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 18,
+      "position": 24,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-desktop-exo",
@@ -242,7 +320,20 @@
     },
     {
       "@type": "ListItem",
-      "position": 19,
+      "position": 25,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "antigravity-chinese",
+        "url": "https://github.com/yiheng8023/antigravity-chinese",
+        "applicationCategory": "Platform Fixes & Runtime Patches",
+        "operatingSystem": "Windows, macOS, Linux, VS Code",
+        "description": "Node.js Chinese localization and lifecycle suite for Antigravity Desktop 2.0 and the VS Code extension, featuring ASAR/menu patching, Swarm UI translation, backup/restore, and drift audits.",
+        "keywords": "Desktop, Localization, Node.js, Patch, VS Code"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-Chinese-Localization",
@@ -255,20 +346,20 @@
     },
     {
       "@type": "ListItem",
-      "position": 20,
+      "position": 27,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-junction-skill-fix",
         "url": "https://github.com/wllzhang/antigravity-junction-skill-fix",
         "applicationCategory": "Platform Fixes & Runtime Patches",
         "operatingSystem": "Windows, Antigravity IDE",
-        "description": "Zero-copy NTFS hardlink directory bridge that resolves Go language server discovery failures for Windows directory junctions (`mklink /J`) and symlinks (`mklink /D`).",
-        "keywords": "Windows, PowerShell, NTFS"
+        "description": "Hybrid dual-mode Windows skill bridge pairing non-destructive skills.json Manifest mode for global skills with zero-pollution NTFS HardLink mode and externalized state for workspace skills, fixing Go 1.23+ reparse-point skips.",
+        "keywords": "Windows, PowerShell, NTFS, Plugin"
       }
     },
     {
       "@type": "ListItem",
-      "position": 21,
+      "position": 28,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-proxy",
@@ -281,7 +372,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 22,
+      "position": 29,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-rtl",
@@ -294,7 +385,20 @@
     },
     {
       "@type": "ListItem",
-      "position": 23,
+      "position": 30,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Antigravity-zh-CN",
+        "url": "https://github.com/MIMICTE/Antigravity-zh-CN",
+        "applicationCategory": "Platform Fixes & Runtime Patches",
+        "operatingSystem": "Windows, macOS",
+        "description": "Zero-dependency Python localization patcher for Antigravity Desktop on Windows and macOS using a native ASAR parser and MutationObserver DOM injection with clean rollback.",
+        "keywords": "Desktop, Localization, Python, Patch"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity2-cn",
@@ -307,7 +411,20 @@
     },
     {
       "@type": "ListItem",
-      "position": 24,
+      "position": 32,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "chuanban-antigravity-theme-patch",
+        "url": "https://github.com/Anarcadia/chuanban-antigravity-theme-patch",
+        "applicationCategory": "Platform Fixes & Runtime Patches",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "Non-invasive loopback CDP runtime patch for Antigravity Desktop 2.0 adding theme presets, CJK/serif typography, 2,371 Chinese UI translations, and read-only SQLite token telemetry without modifying app.asar.",
+        "keywords": "Desktop, Theme, Localization, CDP, Telemetry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
       "item": {
         "@type": "SoftwareApplication",
         "name": "vscode-antigravity-backend-fix",
@@ -320,7 +437,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 25,
+      "position": 34,
       "item": {
         "@type": "SoftwareApplication",
         "name": "ACP-Ant",
@@ -333,7 +450,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 26,
+      "position": 35,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-fast",
@@ -346,7 +463,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 27,
+      "position": 36,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-gyro",
@@ -359,7 +476,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 28,
+      "position": 37,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-remote-wecom",
@@ -372,7 +489,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 29,
+      "position": 38,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-acp",
@@ -385,7 +502,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 30,
+      "position": 39,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-agy-dart",
@@ -398,7 +515,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 31,
+      "position": 40,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-skill-porter",
@@ -411,7 +528,20 @@
     },
     {
       "@type": "ListItem",
-      "position": 32,
+      "position": 41,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "astrbot_plugin_antigravity_acp",
+        "url": "https://github.com/sl251/astrbot_plugin_antigravity_acp",
+        "applicationCategory": "Dedicated Gateways, ACP Adapters & Migration Tooling",
+        "operatingSystem": "Windows, macOS, Linux, Web",
+        "description": "AstrBot native model provider plugin bridging the official agy acp stdio protocol with thinking levels, MCP tool calls, vision input, and a WebUI diagnostics panel.",
+        "keywords": "Python, ACP, Provider, AstrBot, Web"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
       "item": {
         "@type": "SoftwareApplication",
         "name": "flow2api",
@@ -424,7 +554,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 33,
+      "position": 43,
       "item": {
         "@type": "SoftwareApplication",
         "name": "liftgate",
@@ -437,7 +567,20 @@
     },
     {
       "@type": "ListItem",
-      "position": 34,
+      "position": 44,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "opencode-antigravity-acp",
+        "url": "https://github.com/system1970/opencode-antigravity-acp",
+        "applicationCategory": "Dedicated Gateways, ACP Adapters & Migration Tooling",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "OpenCode Desktop and CLI plugin connecting Antigravity models via the official agy acp stdio protocol with Code Mode MCP, Pure ACP opt-out, and plain-text cross-model handoff.",
+        "keywords": "TypeScript, ACP, OpenCode, Plugin, MCP"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
       "item": {
         "@type": "SoftwareApplication",
         "name": "paseo-agy-acp",
@@ -450,7 +593,20 @@
     },
     {
       "@type": "ListItem",
-      "position": 35,
+      "position": 46,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "paseo-antigravity",
+        "url": "https://github.com/robbin/paseo-antigravity",
+        "applicationCategory": "Dedicated Gateways, ACP Adapters & Migration Tooling",
+        "operatingSystem": "macOS, Linux",
+        "description": "Stability-focused Paseo plugin wrapping the official agy acp CLI with SSE stall recovery, process-group cancellation cleanup, and history replay fixes.",
+        "keywords": "TypeScript, ACP, Provider, Paseo"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
       "item": {
         "@type": "SoftwareApplication",
         "name": "pi-antigravity-acp-provider",
@@ -463,7 +619,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 36,
+      "position": 48,
       "item": {
         "@type": "SoftwareApplication",
         "name": "porta",
@@ -476,7 +632,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 37,
+      "position": 49,
       "item": {
         "@type": "SoftwareApplication",
         "name": "refined-antigravity-acp",

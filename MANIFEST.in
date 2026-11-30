@@ -1,0 +1,7 @@
+include LICENSE
+include README.md
+include data/tools.json
+include data/health_snapshot.json
+include data/exclusions.json
+include data/catalog.schema.json
+include docs/llms.txt

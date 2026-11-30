@@ -99,6 +99,90 @@
       "reason_en": "Pruned immediately after GitHub repository returned 404 (deleted, renamed, or made private).",
       "reason_zh": "因 GitHub 仓库返回 404（已删除、改名或转为私有）而被立即清退。",
       "excluded_at": "2026-11-23"
+    },
+    {
+      "repo": "yuhuan-dev/antigravity-usage-monitor",
+      "category": "tos-risk-proxy",
+      "reason_en": "Extracts embedded Google OAuth client_id and GOCSPX client_secret from Antigravity language_server PE/ELF/Mach-O binaries (sidecars/panel/backend/account-oauth.mjs), spoofs antigravity/hub User-Agent against private daily-cloudcode-pa.googleapis.com endpoints, and implements multi-account OAuth token switching.",
+      "reason_zh": "在 sidecars/panel/backend/account-oauth.mjs 中扫描 Antigravity language_server 的 PE/ELF/Mach-O 二进制以提取内置 Google OAuth client_id 与 GOCSPX 密钥，伪造 User-Agent 调用私有 Cloud Code 接口并支持多账号令牌切换。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "amlyczz/dsh-agy-link",
+      "category": "tos-risk-proxy",
+      "reason_en": "Implements a multi-account Google Antigravity pool with sequential/round-robin scheduling, automatic 429/quota-exhaustion failover, browser OAuth/refresh_token import, direct daily-cloudcode-pa.googleapis.com quota queries, and TOS_VIOLATION account quarantine.",
+      "reason_zh": "实现了多账号智能池化与顺次/轮询调度，在触发 429 或额度耗尽时自动跨账号接力，支持 OAuth/refresh_token 导入、直连 daily-cloudcode-pa.googleapis.com 查询配额及 TOS_VIOLATION 隔离熔断机制，违反禁止多账号 429 轮换与 OAuth 凭据代理的收录规范。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "aishadiaodeqishui/agy-monitor",
+      "category": "tos-risk-proxy",
+      "reason_en": "Extracts OAuth clientId/clientSecret directly from installed Antigravity binaries (discoverLocalOAuthClient) for custom oauth2.googleapis.com token exchange, performs automated QUOTA_EXHAUSTED/429 multi-account switching with session resume, and ships explicit anti-ban modes disabling account switching.",
+      "reason_zh": "通过 discoverLocalOAuthClient 从本机 Antigravity 客户端二进制提取 OAuth clientId/clientSecret 以自行向 oauth2.googleapis.com 换取令牌，支持 QUOTA_EXHAUSTED/429 自动切号续跑，并内置针对多账号切号的“四档防封模式”，触发 OAuth 凭据提取与防封风险排除条款。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "chaos-03x/dsh-agy",
+      "category": "tos-risk-proxy",
+      "reason_en": "Implements Google Antigravity OAuth credential extraction/import-export, per-account device fingerprinting, and a multi-account pool with automatic 429 rate-limit rotation for DeepSeek Harness.",
+      "reason_zh": "实现面向 DeepSeek Harness 的 Google Antigravity OAuth 凭据提取与导入导出、独立设备指纹及自动 429 限流轮换多账号池，违反 ToS 与非官方代理排除政策。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "yuhxuiao/agy-acp-gateway",
+      "category": "tos-risk-proxy",
+      "reason_en": "Multi-account pool gateway exposing official agy CLI as Anthropic, OpenAI, and Gemini APIs with 429/503 failover, quota-cap shifting, OAuth token import, and binary context patching.",
+      "reason_zh": "将官方 agy CLI 暴露为 Anthropic、OpenAI 和 Gemini 接口的多账号池网关，支持 429/503 故障转移、配额切换、OAuth Token 导入及二进制上下文补丁。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "dannndouglas/dsh-antigravity-acp",
+      "category": "tos-risk-proxy",
+      "reason_en": "DeepSeek Harness plugin bridging Antigravity ACP whose repo description and README explicitly warn that unauthorized subscription use can lead to Google account suspension or termination.",
+      "reason_zh": "接入 Antigravity ACP 的 DeepSeek Harness 插件，仓库简介与 README 明确警告未经授权的订阅使用可能导致 Google 账号被封禁或终止。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "0DNANCY/agy-claude-style",
+      "category": "tos-risk-proxy",
+      "reason_en": "Top-of-README [!CAUTION] explicitly warns that hardcoded non-disableable 60s forceRefresh quota polling, 25s frontend polling, and local language_server cmdline/CSRF token scraping can trigger Google anti-abuse flags, abnormal quota burn, or account bans.",
+      "reason_zh": "README 顶部 [!CAUTION] 明确提示其写死且不可关闭的 60 秒 forceRefresh 配额轮询、25 秒前端轮询及本机 language_server 进程命令行/CSRF 令牌抓取可能触发 Google 风控、配额消耗异常或账号封禁。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "Fanch-hui/agy-lab",
+      "category": "tos-risk-proxy",
+      "reason_en": "Publishes installer bundles embedding google-oauth-client.json (client_id + client_secret) to import Google Refresh Tokens and exchange them at oauth2.googleapis.com with the aicode scope, patches app.asar with a local /v1internal MITM proxy, and includes experimental ChatGPT subscription sharing with a ToS risk disclaimer.",
+      "reason_zh": "发布包含内置 google-oauth-client.json（client_id 与 client_secret）的安装包，支持导入 Google Refresh Token 并直连 oauth2.googleapis.com 换取 aicode 令牌，同时修补 app.asar 插入本地 /v1internal MITM 代理并内置带 ToS 风险声明的实验性 ChatGPT 订阅共享功能。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "sshahzaiib/agy-bridge",
+      "category": "tos-risk-proxy",
+      "reason_en": "Bridges Claude Code to Antigravity by spawning non-interactive agy -p (--print) subprocesses and polling log files every 1s for RESOURCE_EXHAUSTED (429) model failover instead of using the official agy acp protocol, creating ToS and account-suspension risk.",
+      "reason_zh": "通过拉起非交互式 agy -p（--print）子进程并每秒轮询日志中的 RESOURCE_EXHAUSTED（429）以跨模型故障转移，未采用官方 agy acp 协议，存在违反第三方客户端接入条款及触发账号风控的风险。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "vezlin1/antigravity-bypass-russia",
+      "category": "region-bypass",
+      "reason_en": "SmartDNS NRPT and binary patcher built to bypass Google Antigravity and Gemini regional restrictions in Russia across Windows, macOS, and Linux.",
+      "reason_zh": "通过 SmartDNS NRPT 与二进制补丁在 Windows、macOS 和 Linux 上绕过俄罗斯地区 Google Antigravity 及 Gemini 地理限制的工具。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "werdio325-png/antigravity-android",
+      "category": "region-bypass",
+      "reason_en": "Android ARM64 Antigravity client whose build pipeline (--region-bypass) and binary patcher (gates) explicitly bypass account eligibility and Enterprise Auth checks, distributing antigravity-region-bypass.apk.",
+      "reason_zh": "Android ARM64 版 Antigravity 客户端，其构建脚本（--region-bypass）与二进制补丁（gates）明确绕过账号资格与企业认证检查，并发布 antigravity-region-bypass.apk。",
+      "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "oil-oil/agy-fast-io",
+      "category": "prompt-pack",
+      "reason_en": "Pure Markdown rule plugin (plugin/rules/AGENTS.md plus plugin.json manifest) with zero executable code, hooks, MCP servers, or runtime tools.",
+      "reason_zh": "纯 Markdown 规则集插件（仅含 plugin/rules/AGENTS.md 与 plugin.json 清单），无任何可执行代码、Hook、MCP 或运行时工具（仓库代码语言统计为空）。",
+      "excluded_at": "2026-12-01"
     }
   ]
 }
