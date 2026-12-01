@@ -14,13 +14,6 @@ Prefer the native MCP server tools (`mcp_config.json` -> `scripts/mcp_server.py`
 - **Native MCP Tools & Resources (Preferred when loaded)**:
   - Tools: `aat_recommend`, `aat_search`, `aat_compare`, `aat_info`, `aat_stats`, `aat_doctor`
   - Resources: `aat://catalog` (canonical `data/tools.json`), `aat://llms.txt` (compact AI index)
-- **Zero-Install PyPI / `uvx` CLI & MCP Server (anywhere outside a git clone)**:
-  ```bash
-  uvx --from awesome-antigravity-tools aat recommend "<goal or bug>" --lang zh
-  uvx --from awesome-antigravity-tools aat stats
-  uvx --from awesome-antigravity-tools aat-mcp
-  # or: pip install awesome-antigravity-tools && aat doctor
-  ```
 - **Local CLI (offline & fastest inside a cloned repo)**:
   ```bash
   python "<plugin-root>/scripts/aat_cli.py" recommend "<goal or bug>" --lang zh

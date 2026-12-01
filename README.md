@@ -134,6 +134,6 @@ If your tool is featured in this list, add this badge to your README:
 
 Contributions are welcome! All entries are managed in [`data/tools.json`](data/tools.json) and rendered deterministically into both English and Chinese READMEs via `python scripts/generate_docs.py`.
 
-> **Tip**: This repository also ships as a native Antigravity plugin ([`plugin.json`](plugin.json) + `antigravity-tools-advisor` skill), zero-dependency CLI (`python scripts/aat_cli.py recommend "<intent>"`, `doctor`, `search <query>`), and PyPI package (`pip install awesome-antigravity-tools` or `uvx --from awesome-antigravity-tools aat-mcp` / `aat stats`).
+> **Tip**: This repository also ships as a native Antigravity plugin ([`plugin.json`](plugin.json) + `antigravity-tools-advisor` skill) and CLI (`python scripts/aat_cli.py recommend "<intent>"`, `doctor`, `search <query>`).
 
 Please read our [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before submitting a pull request or issue.

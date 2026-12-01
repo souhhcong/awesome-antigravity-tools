@@ -22,8 +22,8 @@ Curated, schema-validated index, CLI, health telemetry engine, and interactive s
   - `dev.ps1`: Windows PowerShell task runner (`all`, `validate`, `generate`, `export`, `build-site`, `test`, `mcp-test`, `audit`, `discover`, `doctor`, `serve`).
 - `docs/` — GitHub Pages static web explorer (`index.html`, `app.js`, `catalog-logic.js`, `insights.js`, `styles.css` with `?tag=`, `?featured=`, `?code=` language filter, `?compare=`, card install copy, and `?` shortcuts dialog) plus generated bundles (`catalog-bundle.json`, `llms.txt`, `feed.xml`, `sitemap.xml`, `robots.txt`, `logo.svg`).
 - `skills/antigravity-tools-advisor/`, `plugin.json`, & `mcp_config.json` — Native Antigravity plugin and stdio MCP server packaging.
-- `pyproject.toml`, `setup.py`, & `MANIFEST.in` — Zero-dependency PyPI packaging for `aat` (`awesome_antigravity_tools.aat_cli:main`) and `aat-mcp` (`awesome_antigravity_tools.mcp_server:main`), mapping `scripts/` into the isolated `awesome_antigravity_tools` package namespace via `[tool.setuptools.package-dir]` with SPDX `license = "MIT"` + `license-files = ["LICENSE"]`. During wheel builds (`BuildPyWithBundledData` in `setup.py`), canonical `data/tools.json`, `data/health_snapshot.json`, `data/exclusions.json`, and `docs/llms.txt` are copied into `awesome_antigravity_tools/_bundled/` inside the wheel (failing fast with `FileNotFoundError` if any source file is missing, and never mutating editable/git working trees); both `aat_cli.py` and `mcp_server.py` resolve repo files first and fall back to `_bundled/` when installed standalone.
-- `.github/workflows/` — CI workflows including `lint-and-links.yml`, `health-check.yml`, `pages.yml`, `submission-triage.yml`, read-only weekly `discovery-radar.yml` (`contents: read`), and `publish-pypi.yml` (sdist/wheel build, out-of-repo smoke test of `aat` / `aat-mcp`, and OIDC Trusted Publishing to PyPI on GitHub Release).
+- `pyproject.toml`, `setup.py`, & `MANIFEST.in` — Optional local Python packaging (`pip install .` / editable) for `aat` (`awesome_antigravity_tools.aat_cli:main`) and `aat-mcp` (`awesome_antigravity_tools.mcp_server:main`), mapping `scripts/` into the `awesome_antigravity_tools` namespace with build-time `_bundled/` data fallback.
+- `.github/workflows/` — CI workflows including `lint-and-links.yml`, `health-check.yml`, `pages.yml`, `submission-triage.yml`, and read-only weekly `discovery-radar.yml` (`contents: read`).
 - `tests/` — Offline Python (`test_mcp_server.py`, `test_tooling.py`, `test_site_artifacts.py`) and Node.js (`test_web.mjs`) test suites.
 
 ## Canonical Commands
@@ -39,15 +39,6 @@ python scripts/aat_cli.py verify --check-sync --strict-warnings
 python scripts/aat_cli.py recommend "<goal or symptom>" --lang zh
 python scripts/aat_cli.py compare <tool1> <tool2> --markdown
 python scripts/aat_cli.py doctor --json
-
-# Packaged standalone CLI & MCP server usage (PyPI / uvx, works outside a git checkout)
-pip install awesome-antigravity-tools
-aat stats
-aat recommend "<goal or symptom>" --lang zh
-aat-mcp --self-test
-# Or zero-install via uvx:
-uvx --from awesome-antigravity-tools aat stats
-uvx --from awesome-antigravity-tools aat-mcp
 
 # MCP stdio server self-test (from repo checkout)
 python scripts/mcp_server.py --self-test
