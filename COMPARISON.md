@@ -74,3 +74,4 @@
 | [astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp) | `HEALTHY` | **88** | 22 | Python | MIT | `v0.10.2` | Windows, macOS, Linux, Web |
 | [antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) | `HEALTHY` | **80** | 6 | Python | MIT | `v1.0.1` | Cross-Platform |
 | [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) | `HEALTHY` | **83** | 1 | JavaScript | MIT | `v0.1.0` | macOS |
+| [Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard) | `UNAUDITED` | - | 0 | - | - | - | macOS, Linux |

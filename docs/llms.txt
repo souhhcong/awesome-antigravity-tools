@@ -6,7 +6,7 @@
 - **Interactive Explorer**: https://wllzhang.github.io/awesome-antigravity-tools/
 - **Machine-Readable Bundle**: https://wllzhang.github.io/awesome-antigravity-tools/catalog-bundle.json
 - **RSS Feed**: https://wllzhang.github.io/awesome-antigravity-tools/feed.xml
-- **Ecosystem Pulse**: 49 tools across 4 categories | 89,467 combined stars | 49/49 active (100.0%) | Avg Health Score: 89.6/100
+- **Ecosystem Pulse**: 50 tools across 4 categories | 89,467 combined stars | 49/50 active (98.0%) | Avg Health Score: 89.6/100
 
 ## Official CLI & SDKs (3)
 
@@ -88,7 +88,7 @@ System-level hotfixes, localization injectors, network bridges, and patches solv
 - [antigravity-junction-skill-fix](https://github.com/wllzhang/antigravity-junction-skill-fix) (`wllzhang/antigravity-junction-skill-fix` | HEALTHY 79/100 | ★0 | Windows, Antigravity IDE): Hybrid dual-mode Windows skill bridge pairing non-destructive skills.json Manifest mode for global skills with zero-pollution NTFS HardLink mode and externalized state for workspace skills, fixing Go 1.23+ reparse-point skips. Exclusivity: Resolves the Antigravity Go 1.23+ language server (`language_server.exe`) Windows reparse-point skip bug via a native `SessionStart` plugin hook combining global `~/.gemini/config/skills.json` manifests and zero-pollution workspace NTFS hardlinks. Tags: Windows, PowerShell, NTFS, Plugin.
   - Install: `git clone https://github.com/wllzhang/antigravity-junction-skill-fix.git && pwsh -ExecutionPolicy Bypass -File .\antigravity-junction-skill-fix\install.ps1`
 
-## Dedicated Gateways, ACP Adapters & Migration Tooling (16)
+## Dedicated Gateways, ACP Adapters & Migration Tooling (17)
 
 Engineering utilities built around the official Antigravity Agent Client Protocol (`agy acp`), native plugin specifications (`plugin.json`), and companion Google AI (Flow) media API gateways.
 
@@ -124,3 +124,5 @@ Engineering utilities built around the official Antigravity Agent Client Protoco
   - Install: `Install CLI per repository README`
 - [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) (`lukeinx/agy-remote-wecom` | HEALTHY 83/100 | ★1 | macOS): Control local Antigravity (agy) terminal and background agy acp sessions from WeCom on macOS over an outbound WebSocket connection, with session resume, attachments, model/mode switching, and tool-approval cards. Exclusivity: Built exclusively around Google Antigravity's native agy CLI, lifecycle hook plugin specification, and agy acp background session protocol. Tags: Node.js, ACP, WeCom, Remote Control, Hook Plugin.
   - Install: `npm install -g agy-remote-wecom && agy-remote setup`
+- [Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard) (`Riho-He/antigravity-compaction-guard` | UNAUDITED N/A | ★0 | macOS, Linux): Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned /handoff relay preventing 300k+ TTFT cliffs and 30m+ KV-cache drops, with crash-safe ConversationService reconciliation and a local log benchmark. Exclusivity: Built exclusively for Google Antigravity's native plugin.json manifest, PreInvocation/SessionStart lifecycle hooks, and local ConversationService session relay. Tags: Python, Hooks, Plugin, Context, Benchmark.
+  - Install: `git clone --depth 1 https://github.com/Riho-He/antigravity-compaction-guard.git ~/.gemini/config/plugins/compaction-guard`

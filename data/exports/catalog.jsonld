@@ -4,7 +4,7 @@
   "name": "Awesome Antigravity Tools",
   "description": "Strictly curated directory of 100% Google Antigravity-exclusive engineering tools, IDE extensions, runtime hotfixes, and ACP gateways.",
   "url": "https://github.com/wllzhang/awesome-antigravity-tools",
-  "numberOfItems": 49,
+  "numberOfItems": 50,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -544,6 +544,19 @@
       "position": 42,
       "item": {
         "@type": "SoftwareApplication",
+        "name": "Compaction Guard",
+        "url": "https://github.com/Riho-He/antigravity-compaction-guard",
+        "applicationCategory": "Dedicated Gateways, ACP Adapters & Migration Tooling",
+        "operatingSystem": "macOS, Linux",
+        "description": "Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned /handoff relay preventing 300k+ TTFT cliffs and 30m+ KV-cache drops, with crash-safe ConversationService reconciliation and a local log benchmark.",
+        "keywords": "Python, Hooks, Plugin, Context, Benchmark"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "item": {
+        "@type": "SoftwareApplication",
         "name": "flow2api",
         "url": "https://github.com/TheSmallHanCat/flow2api",
         "applicationCategory": "Dedicated Gateways, ACP Adapters & Migration Tooling",
@@ -554,7 +567,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 43,
+      "position": 44,
       "item": {
         "@type": "SoftwareApplication",
         "name": "liftgate",
@@ -567,7 +580,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 44,
+      "position": 45,
       "item": {
         "@type": "SoftwareApplication",
         "name": "opencode-antigravity-acp",
@@ -580,7 +593,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 45,
+      "position": 46,
       "item": {
         "@type": "SoftwareApplication",
         "name": "paseo-agy-acp",
@@ -593,7 +606,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 46,
+      "position": 47,
       "item": {
         "@type": "SoftwareApplication",
         "name": "paseo-antigravity",
@@ -606,7 +619,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 47,
+      "position": 48,
       "item": {
         "@type": "SoftwareApplication",
         "name": "pi-antigravity-acp-provider",
@@ -619,7 +632,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 48,
+      "position": 49,
       "item": {
         "@type": "SoftwareApplication",
         "name": "porta",
@@ -632,7 +645,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 49,
+      "position": 50,
       "item": {
         "@type": "SoftwareApplication",
         "name": "refined-antigravity-acp",
