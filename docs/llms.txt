@@ -6,7 +6,7 @@
 - **Interactive Explorer**: https://wllzhang.github.io/awesome-antigravity-tools/
 - **Machine-Readable Bundle**: https://wllzhang.github.io/awesome-antigravity-tools/catalog-bundle.json
 - **RSS Feed**: https://wllzhang.github.io/awesome-antigravity-tools/feed.xml
-- **Ecosystem Pulse**: 49 tools across 4 categories | 91,335 combined stars | 49/49 active (100.0%) | Avg Health Score: 89.7/100
+- **Ecosystem Pulse**: 50 tools across 4 categories | 91,335 combined stars | 49/50 active (98.0%) | Avg Health Score: 89.7/100
 
 ## Official CLI & SDKs (3)
 
@@ -19,7 +19,7 @@ First-party command-line harnesses, SDKs, and official plugins maintained by Goo
 - [robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) (`google-deepmind/robotics-antigravity-plugin` | HEALTHY 94/100 | ★509 | Linux, macOS, Cross-Platform): Official Google DeepMind Antigravity plugin suite providing Python tooling and workflows for MuJoCo simulation and real-world agentic robotics. Exclusivity: First-party Google DeepMind repository packaged specifically around Antigravity's native plugins.json specification. Tags: Official, DeepMind, Python, Robotics, Plugin.
   - Install: `Clone repository and register via Antigravity plugins configuration per README`
 
-## IDE Extensions & Cockpits (20)
+## IDE Extensions & Cockpits (21)
 
 Extensions and desktop applications designed exclusively to monitor Antigravity model quotas, manage accounts, and provide HUD telemetry.
 
@@ -63,6 +63,8 @@ Extensions and desktop applications designed exclusively to monitor Antigravity 
   - Install: `cargo install --path . (or download prebuilt binary from GitHub Releases)`
 - [agy-meme](https://github.com/jiangnanquan/agy-meme) (`jiangnanquan/agy-meme` | HEALTHY 80/100 | ★3 | Windows, macOS, Linux): Bidirectional Neko reaction stickers, Cmd/Ctrl+Shift+M inline composer picker, and Desktop-isolated zero-dependency MCP plugin (48 universal RGBA die-cut WebP stickers) for Google Antigravity Desktop. Exclusivity: Built exclusively on Antigravity's native plugin.json specification and Antigravity Desktop 2.0+ Electron app.asar IPC/preload overlay with automatic agy CLI process-tree isolation. Tags: Desktop, Plugin, MCP, Node.js.
   - Install: `git clone https://github.com/jiangnanquan/agy-meme && cd agy-meme && ./install.sh`
+- [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) (`sb1733831438-maker/gravity-hud` | UNAUDITED N/A | ★0 | Windows, macOS, Linux): Unofficial Node.js status line for Antigravity CLI (agy) showing model, git, context and quota bars, plus optional live tools, subagents, and todos from the session transcript. Exclusivity: Built solely as a custom statusLine command for Google Antigravity CLI (agy); it reads agy's status-line JSON and session transcript, and is not a multi-agent tool. Tags: JavaScript, CLI, Statusline, Quota, HUD.
+  - Install: `npx github:sb1733831438-maker/gravity-hud install`
 
 ## Platform Fixes & Runtime Patches (10)
 

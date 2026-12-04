@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh-CN.md)
-[![收录工具数](https://img.shields.io/badge/精选收录-49%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
+[![收录工具数](https://img.shields.io/badge/精选收录-50%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
 [![每日健康巡检](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
 [![巡检状态](https://img.shields.io/badge/巡检状态-49/49%20%E6%B4%BB%E8%B7%83%20%28100%25%29-brightgreen)](health_report.zh-CN.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
@@ -26,14 +26,14 @@
 - 正面攻克 Antigravity 运行时的特定缺陷、系统级死锁或配额盲区；
 - 由统一数据源 `data/tools.json` 驱动，每日自动执行健康度与活性巡检（`scripts/health-check.py`）。
 
-> **生态脉搏**：共收录 `49` 款专有工具（`4` 个分类）· 合计 `91.3k` Stars · `49/49` 活跃（`100.0%`）· 平均健康分：`89.7/100`（[完整巡检报告](health_report.zh-CN.md)）
+> **生态脉搏**：共收录 `50` 款专有工具（`4` 个分类）· 合计 `91.3k` Stars · `49/49` 活跃（`100.0%`）· 平均健康分：`89.7/100`（[完整巡检报告](health_report.zh-CN.md)）
 
 ---
 
 ## 目录
 
 - [🚀 官方 CLI 与开发套件 (3)](#-官方-cli-与开发套件)
-- [🖥️ IDE 扩展与专属控制台 (20)](#️-ide-扩展与专属控制台)
+- [🖥️ IDE 扩展与专属控制台 (21)](#️-ide-扩展与专属控制台)
 - [🔧 平台补丁与底层运行时修复 (10)](#-平台补丁与底层运行时修复)
 - [🔌 专用网关、ACP 适配器与迁移工具 (16)](#-专用网关acp-适配器与迁移工具)
 - [🏷️ 项目徽章 (Badge)](#️-项目徽章-badge)
@@ -72,6 +72,7 @@
 - [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) - 基于 Rust (Tauri v2) + React 构建的桌面级 Antigravity 账号管理与一键切换工具。 `Desktop` `Rust` `Tauri`
 - [antigravity-panel](https://github.com/n2ns/antigravity-panel) - 专为 Google Antigravity IDE 打造的配额监控与缓存管理面板，支持多模型额度、周限额与趋势统计。 `VS Code` `TypeScript` `Quota`
 - [AntigravityManager](https://github.com/Draculabo/AntigravityManager) - 面向 Antigravity Classic、Antigravity IDE 与 `agy` CLI 的多客户端账号管理桌面端，支持实时配额查看与无缝切换。 `Desktop` `TypeScript` `Quota`
+- [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - 非官方的 Antigravity CLI（agy）状态栏，显示模型、Git、上下文与配额进度条，可选读取会话记录中的实时工具、子代理与待办。 `JavaScript` `CLI` `Statusline` `Quota` `HUD`
 - [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) - 专为 Google Antigravity 桌面端打造的原生光学界面套件，内置四套深浅棱镜主题、512K 呼吸上下文试管、推理档位滑块与像素桌宠。 `Desktop` `UI` `WebGL2` `Plugin` `JavaScript`
 - [paragravity](https://github.com/edison-land/paragravity) - 无侵入式 Google Antigravity 多账号并行与独立沙箱多开管理器，支持同时运行多个隔离实例。 `Python` `CLI` `Multi-Account` `Sandbox`
 - [vscode-antigravity-cockpit](https://github.com/jlcodes99/vscode-antigravity-cockpit) - Antigravity 标杆级 VS Code 扩展，支持多模型配额实时监控、状态栏倒计时提示、多模型置顶及模型能力 HUD。 `VS Code` `TypeScript` `HUD`

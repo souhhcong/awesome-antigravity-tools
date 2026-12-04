@@ -532,6 +532,31 @@
       "added_at": "2026-11-18"
     },
     {
+      "id": "gravity-hud",
+      "name": "gravity-hud",
+      "repo": "sb1733831438-maker/gravity-hud",
+      "url": "https://github.com/sb1733831438-maker/gravity-hud",
+      "category": "ide-extensions-cockpits",
+      "description_en": "Unofficial Node.js status line for Antigravity CLI (agy) showing model, git, context and quota bars, plus optional live tools, subagents, and todos from the session transcript.",
+      "description_zh": "非官方的 Antigravity CLI（agy）状态栏，显示模型、Git、上下文与配额进度条，可选读取会话记录中的实时工具、子代理与待办。",
+      "exclusivity_reason_en": "Built solely as a custom statusLine command for Google Antigravity CLI (agy); it reads agy's status-line JSON and session transcript, and is not a multi-agent tool.",
+      "exclusivity_reason_zh": "专门作为 Google Antigravity CLI（agy）的自定义 statusLine 命令编写，只读取 agy 的状态栏 JSON 与会话记录，并非跨平台通用插件。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "JavaScript",
+        "CLI",
+        "Statusline",
+        "Quota",
+        "HUD"
+      ],
+      "install_hint": "npx github:sb1733831438-maker/gravity-hud install",
+      "added_at": "2026-12-04"
+    },
+    {
       "id": "obsidian-prism",
       "name": "obsidian-prism",
       "repo": "RMvdesi/obsidian-prism",

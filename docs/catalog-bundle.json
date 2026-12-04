@@ -4,15 +4,16 @@
   "repository": "wllzhang/awesome-antigravity-tools",
   "site_url": "https://wllzhang.github.io/awesome-antigravity-tools/",
   "summary": {
-    "total_tools": 49,
+    "total_tools": 50,
     "total_categories": 4,
     "healthy_tools": 49,
-    "health_ratio_pct": 100.0,
+    "health_ratio_pct": 98.0,
     "total_stars": 91335,
     "total_forks": 8936,
     "average_health_score": 89.7,
     "by_status": {
-      "HEALTHY": 49
+      "HEALTHY": 49,
+      "UNAUDITED": 1
     },
     "by_language": [
       {
@@ -33,7 +34,7 @@
       },
       {
         "name": "Unspecified",
-        "count": 1
+        "count": 2
       },
       {
         "name": "Go",
@@ -47,15 +48,15 @@
     "by_platform": [
       {
         "name": "Windows",
-        "count": 35
+        "count": 36
       },
       {
         "name": "macOS",
-        "count": 35
+        "count": 36
       },
       {
         "name": "Linux",
-        "count": 32
+        "count": 33
       },
       {
         "name": "Antigravity IDE",
@@ -93,23 +94,23 @@
       },
       {
         "name": "CLI",
-        "count": 10
+        "count": 11
       },
       {
         "name": "Quota",
-        "count": 10
+        "count": 11
       },
       {
         "name": "ACP",
         "count": 10
       },
       {
-        "name": "Localization",
+        "name": "JavaScript",
         "count": 9
       },
       {
-        "name": "JavaScript",
-        "count": 8
+        "name": "Localization",
+        "count": 9
       },
       {
         "name": "Python",
@@ -136,7 +137,7 @@
         "count": 4
       },
       {
-        "name": "Context",
+        "name": "HUD",
         "count": 4
       }
     ]
@@ -909,6 +910,43 @@
         "latest_release": "v0.36.0",
         "pushed_at": "2026-12-04T00:48:47Z",
         "days_inactive": 0
+      }
+    },
+    {
+      "id": "gravity-hud",
+      "name": "gravity-hud",
+      "repo": "sb1733831438-maker/gravity-hud",
+      "url": "https://github.com/sb1733831438-maker/gravity-hud",
+      "category": "ide-extensions-cockpits",
+      "description_en": "Unofficial Node.js status line for Antigravity CLI (agy) showing model, git, context and quota bars, plus optional live tools, subagents, and todos from the session transcript.",
+      "description_zh": "非官方的 Antigravity CLI（agy）状态栏，显示模型、Git、上下文与配额进度条，可选读取会话记录中的实时工具、子代理与待办。",
+      "exclusivity_reason_en": "Built solely as a custom statusLine command for Google Antigravity CLI (agy); it reads agy's status-line JSON and session transcript, and is not a multi-agent tool.",
+      "exclusivity_reason_zh": "专门作为 Google Antigravity CLI（agy）的自定义 statusLine 命令编写，只读取 agy 的状态栏 JSON 与会话记录，并非跨平台通用插件。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "JavaScript",
+        "CLI",
+        "Statusline",
+        "Quota",
+        "HUD"
+      ],
+      "install_hint": "npx github:sb1733831438-maker/gravity-hud install",
+      "added_at": "2026-12-04",
+      "telemetry": {
+        "status": "UNAUDITED",
+        "health_score": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": null,
+        "license": null,
+        "latest_release": null,
+        "pushed_at": null,
+        "days_inactive": null
       }
     },
     {
