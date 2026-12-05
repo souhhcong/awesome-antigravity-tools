@@ -1,9 +1,9 @@
 # Awesome Antigravity Tools - 每日仓库健康与清退巡检报告
 
-> **生成时间**：`2026-12-04 02:56:17 UTC`  
+> **生成时间**：`2026-12-05 10:20:29 UTC`  
 > **本次巡检仓库总数**：`49`  
 > **活跃健康比例**：`49/49` (100.0%)  
-> **合计 GitHub Stars**：`91,335` · **平均健康分**：`89.7/100`
+> **合计 GitHub Stars**：`93,204` · **平均健康分**：`89.8/100`
 
 [English Report](health_report.md) · [返回中文精选榜](README.zh-CN.md)
 
@@ -22,54 +22,54 @@
 
 | 项目名称 | 所属分类 | 健康状态 | 健康分 | Stars | 主语言 | 开源协议 | 最新版本 | 最近推送 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | 🚀 官方 CLI 与开发套件 | 🟢 活跃 | **84** | 3,453 (+30) | - | - | `1.5.23` | 0天前 |
-| [antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | 🚀 官方 CLI 与开发套件 | 🟢 活跃 | **97** | 4,388 (+21) | Python | Apache-2.0 | - | 14天前 |
-| [robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | 🚀 官方 CLI 与开发套件 | 🟢 活跃 | **94** | 509 (+10) | Python | Apache-2.0 | - | 9天前 |
-| [agy-auth](https://github.com/fikrilal/agy-auth) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **90** | 135 (+3) | Go | MIT | `v0.5.3` | 10天前 |
-| [agy-beautify](https://github.com/hongyanmo/agy-beautify) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 139 (+15) | JavaScript | MIT | `v2.2.1` | 0天前 |
-| [agy-capsule](https://github.com/Lumidarin/agy-capsule) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 450 (+4) | JavaScript | MIT | `v1.6.5` | 1天前 |
-| [agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 386 (+19) | JavaScript | MIT | `v1.0.15` | 0天前 |
-| [agy-hud](https://github.com/franksde/agy-hud) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 113 (+4) | TypeScript | MIT | `v0.1.21` | 1天前 |
-| [agy-market](https://github.com/azwosile/agy-market) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **83** | 94 (+1) | JavaScript | MIT | `v2.0.2` | 2天前 |
-| [agy-max](https://github.com/wangbingnan136/agy-max) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 211 (+3) | JavaScript | MIT | `v1.4.6` | 0天前 |
-| [agy-meme](https://github.com/jiangnanquan/agy-meme) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **80** | 3 | JavaScript | MIT | `v1.3.0` | 10天前 |
-| [agy-powerline](https://github.com/wassim-azi/agy-powerline) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 109 (+9) | JavaScript | MIT | `v2.1.1` | 1天前 |
-| [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **100** | 4,369 (+367) | JavaScript | MIT | `v2.19.14` | 0天前 |
-| [agy-switch](https://github.com/anglee0323/agy-switch) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **82** | 286 (+8) | Rust | NOASSERTION | `v4.10.20` | 2天前 |
-| [agy-tui](https://github.com/jswysnemc/agy-tui) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **84** | 22 (+1) | Rust | AGPL-3.0 | `v0.3.0` | 0天前 |
-| [antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **97** | 868 (+44) | JavaScript | MIT | `v1.5.1` | 0天前 |
-| [antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 2,444 (+120) | JavaScript | MIT | `v0.9.9` | 0天前 |
-| [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 34,867 (+88) | Rust | NOASSERTION | `v5.0.5` | 0天前 |
-| [antigravity-panel](https://github.com/n2ns/antigravity-panel) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **94** | 968 (+5) | TypeScript | Apache-2.0 | `v2.8.5` | 8天前 |
-| [AntigravityManager](https://github.com/Draculabo/AntigravityManager) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **90** | 2,640 (+7) | TypeScript | NOASSERTION | `v0.36.0` | 0天前 |
-| [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **100** | 4,319 (+283) | JavaScript | GPL-3.0 | `v1.0.8` | 3天前 |
-| [paragravity](https://github.com/edison-land/paragravity) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **84** | 400 (+3) | Python | MIT | `v1.2.0` | 66天前 |
-| [vscode-antigravity-cockpit](https://github.com/jlcodes99/vscode-antigravity-cockpit) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 4,879 (-1) | TypeScript | MIT | `v2.1.53` | 21天前 |
+| [antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | 🚀 官方 CLI 与开发套件 | 🟢 活跃 | **84** | 3,487 (+34) | - | - | `1.5.25` | 0天前 |
+| [antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | 🚀 官方 CLI 与开发套件 | 🟢 活跃 | **97** | 4,419 (+31) | Python | Apache-2.0 | - | 15天前 |
+| [robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | 🚀 官方 CLI 与开发套件 | 🟢 活跃 | **94** | 518 (+9) | Python | Apache-2.0 | - | 10天前 |
+| [agy-auth](https://github.com/fikrilal/agy-auth) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **90** | 137 (+2) | Go | MIT | `v0.5.3` | 12天前 |
+| [agy-beautify](https://github.com/hongyanmo/agy-beautify) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 153 (+14) | JavaScript | MIT | `v2.2.1` | 1天前 |
+| [agy-capsule](https://github.com/Lumidarin/agy-capsule) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 464 (+14) | JavaScript | MIT | `v1.7.1` | 0天前 |
+| [agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 403 (+17) | JavaScript | MIT | `v1.0.16` | 0天前 |
+| [agy-hud](https://github.com/franksde/agy-hud) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 119 (+6) | TypeScript | MIT | `v0.1.21` | 3天前 |
+| [agy-market](https://github.com/azwosile/agy-market) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **83** | 98 (+4) | JavaScript | MIT | `v2.0.2` | 4天前 |
+| [agy-max](https://github.com/wangbingnan136/agy-max) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 221 (+10) | JavaScript | MIT | `v1.4.6` | 0天前 |
+| [agy-meme](https://github.com/jiangnanquan/agy-meme) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **80** | 3 | JavaScript | MIT | `v1.3.0` | 12天前 |
+| [agy-powerline](https://github.com/wassim-azi/agy-powerline) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 113 (+4) | JavaScript | MIT | `v2.1.1` | 2天前 |
+| [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **100** | 4,732 (+363) | JavaScript | MIT | `v2.19.16` | 0天前 |
+| [agy-switch](https://github.com/anglee0323/agy-switch) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **82** | 290 (+4) | Rust | NOASSERTION | `v4.10.20` | 3天前 |
+| [agy-tui](https://github.com/jswysnemc/agy-tui) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **84** | 25 (+3) | Rust | AGPL-3.0 | `v0.3.0` | 0天前 |
+| [antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **97** | 888 (+20) | JavaScript | MIT | `v1.5.2` | 1天前 |
+| [antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **97** | 2,558 (+114) | JavaScript | MIT | `v1.0.2` | 0天前 |
+| [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 34,954 (+87) | Rust | NOASSERTION | `v5.0.5` | 0天前 |
+| [antigravity-panel](https://github.com/n2ns/antigravity-panel) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **94** | 970 (+2) | TypeScript | Apache-2.0 | `v2.8.5` | 9天前 |
+| [AntigravityManager](https://github.com/Draculabo/AntigravityManager) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **90** | 2,652 (+12) | TypeScript | NOASSERTION | `v0.36.0` | 1天前 |
+| [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **100** | 4,583 (+264) | JavaScript | GPL-3.0 | `v1.0.8` | 0天前 |
+| [paragravity](https://github.com/edison-land/paragravity) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **84** | 404 (+4) | Python | MIT | `v1.2.0` | 68天前 |
+| [vscode-antigravity-cockpit](https://github.com/jlcodes99/vscode-antigravity-cockpit) | 🖥️ IDE 扩展与专属控制台 | 🟢 活跃 | **93** | 4,880 (+1) | TypeScript | MIT | `v2.1.53` | 23天前 |
 | [agy-desktop-exo](https://github.com/jiangnanquan/agy-desktop-exo) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **63** | 0 | JavaScript | NOASSERTION | - | 0天前 |
-| [antigravity-chinese](https://github.com/yiheng8023/antigravity-chinese) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **93** | 327 (+1) | JavaScript | MIT | `v3.3.68` | 0天前 |
-| [Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **100** | 4,636 (+173) | JavaScript | MIT | `v2.37.0` | 0天前 |
-| [antigravity-junction-skill-fix](https://github.com/wllzhang/antigravity-junction-skill-fix) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **79** | 0 | PowerShell | MIT | `v2.1.0` | 3天前 |
-| [antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **93** | 6,542 (+98) | JavaScript | NOASSERTION | `v2.6.17` | 0天前 |
-| [antigravity-rtl](https://github.com/mmnaderi/antigravity-rtl) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **93** | 431 (+8) | JavaScript | MIT | `v1.7.0` | 2天前 |
-| [Antigravity-zh-CN](https://github.com/MIMICTE/Antigravity-zh-CN) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **88** | 709 (+5) | Python | MIT | `v2.21.1` | 56天前 |
-| [antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **96** | 3,329 (+74) | JavaScript | MIT | - | 0天前 |
-| [chuanban-antigravity-theme-patch](https://github.com/Anarcadia/chuanban-antigravity-theme-patch) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **93** | 1,119 (+15) | JavaScript | MIT | `v6.2.2` | 1天前 |
-| [vscode-antigravity-backend-fix](https://github.com/HeshamNoaman/vscode-antigravity-backend-fix) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **69** | 5 | JavaScript | MIT | - | 34天前 |
-| [ACP-Ant](https://github.com/czg86389-hub/ACP-Ant) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 119 (+1) | Python | MIT | `v1.5.9` | 6天前 |
-| [agy-fast](https://github.com/INK-Q/agy-fast) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **100** | 3,715 (+421) | TypeScript | MIT | `v0.3.4` | 2天前 |
-| [agy-gyro](https://github.com/topjohnwu/agy-gyro) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **89** | 51 | Rust | MIT | `0.2.4` | 2天前 |
-| [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **83** | 1 | JavaScript | MIT | `v0.1.0` | 3天前 |
-| [antigravity-acp](https://github.com/shubzkothekar/antigravity-acp) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **84** | 93 | TypeScript | MIT | `v1.2.0` | 67天前 |
-| [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 317 (+13) | JavaScript | MIT | `v1.15.1` | 0天前 |
-| [antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **80** | 6 | Python | MIT | `v1.0.1` | 18天前 |
-| [astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **88** | 23 (+1) | Python | MIT | `v0.10.3` | 0天前 |
-| [flow2api](https://github.com/TheSmallHanCat/flow2api) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **96** | 3,230 (+4) | Python | MIT | - | 6天前 |
-| [liftgate](https://github.com/acking-you/liftgate) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **89** | 63 (+1) | Rust | Apache-2.0 | `v0.3.16` | 0天前 |
-| [opencode-antigravity-acp](https://github.com/system1970/opencode-antigravity-acp) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **90** | 56 (+2) | TypeScript | MIT | `v0.2.2` | 10天前 |
-| [paseo-agy-acp](https://github.com/tiezbro/paseo-agy-acp) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 75 | TypeScript | Apache-2.0 | `v2.13.0` | 3天前 |
-| [paseo-antigravity](https://github.com/robbin/paseo-antigravity) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **82** | 63 (+2) | TypeScript | NOASSERTION | `v0.8.0` | 0天前 |
-| [pi-antigravity-acp-provider](https://github.com/zacbemis/pi-antigravity-acp-provider) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 131 (+4) | TypeScript | MIT | `v0.1.25` | 1天前 |
-| [porta](https://github.com/L1M80/porta) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 219 (+1) | TypeScript | MIT | `v0.16.3` | 0天前 |
+| [antigravity-chinese](https://github.com/yiheng8023/antigravity-chinese) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **93** | 335 (+8) | JavaScript | MIT | `v3.3.70` | 1天前 |
+| [Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **100** | 4,885 (+249) | JavaScript | MIT | `v2.38.0` | 0天前 |
+| [antigravity-junction-skill-fix](https://github.com/wllzhang/antigravity-junction-skill-fix) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **79** | 0 | PowerShell | MIT | `v2.1.0` | 4天前 |
+| [antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **93** | 6,610 (+68) | JavaScript | NOASSERTION | `v2.6.20` | 0天前 |
+| [antigravity-rtl](https://github.com/mmnaderi/antigravity-rtl) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **93** | 435 (+4) | JavaScript | MIT | `v1.7.0` | 4天前 |
+| [Antigravity-zh-CN](https://github.com/MIMICTE/Antigravity-zh-CN) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **88** | 717 (+8) | Python | MIT | `v2.21.1` | 57天前 |
+| [antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **96** | 3,418 (+89) | JavaScript | MIT | - | 1天前 |
+| [chuanban-antigravity-theme-patch](https://github.com/Anarcadia/chuanban-antigravity-theme-patch) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **93** | 1,139 (+20) | JavaScript | MIT | `v6.3.4` | 0天前 |
+| [vscode-antigravity-backend-fix](https://github.com/HeshamNoaman/vscode-antigravity-backend-fix) | 🔧 平台补丁与底层运行时修复 | 🟢 活跃 | **69** | 5 | JavaScript | MIT | - | 35天前 |
+| [ACP-Ant](https://github.com/czg86389-hub/ACP-Ant) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 122 (+3) | Python | MIT | `v1.5.9` | 7天前 |
+| [agy-fast](https://github.com/INK-Q/agy-fast) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **100** | 4,092 (+377) | TypeScript | MIT | `v0.3.4` | 4天前 |
+| [agy-gyro](https://github.com/topjohnwu/agy-gyro) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **89** | 51 | Rust | MIT | `0.2.4` | 3天前 |
+| [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **83** | 1 | JavaScript | MIT | `v0.1.0` | 5天前 |
+| [antigravity-acp](https://github.com/shubzkothekar/antigravity-acp) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **84** | 93 | TypeScript | MIT | `v1.2.0` | 68天前 |
+| [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 328 (+11) | JavaScript | MIT | `v1.18.6` | 0天前 |
+| [antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **80** | 6 | Python | MIT | `v1.0.1` | 20天前 |
+| [astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **88** | 26 (+3) | Python | MIT | `v0.11.0` | 0天前 |
+| [flow2api](https://github.com/TheSmallHanCat/flow2api) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 3,230 | Python | MIT | - | 8天前 |
+| [liftgate](https://github.com/acking-you/liftgate) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **89** | 64 (+1) | Rust | Apache-2.0 | `v0.3.19` | 0天前 |
+| [opencode-antigravity-acp](https://github.com/system1970/opencode-antigravity-acp) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **90** | 59 (+3) | TypeScript | MIT | `v0.2.2` | 11天前 |
+| [paseo-agy-acp](https://github.com/tiezbro/paseo-agy-acp) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 76 (+1) | TypeScript | Apache-2.0 | `v2.13.0` | 5天前 |
+| [paseo-antigravity](https://github.com/robbin/paseo-antigravity) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **82** | 64 (+1) | TypeScript | NOASSERTION | `v0.9.0` | 0天前 |
+| [pi-antigravity-acp-provider](https://github.com/zacbemis/pi-antigravity-acp-provider) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 135 (+4) | TypeScript | MIT | `v0.1.25` | 3天前 |
+| [porta](https://github.com/L1M80/porta) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **93** | 219 | TypeScript | MIT | `v0.16.3` | 2天前 |
 | [refined-antigravity-acp](https://github.com/simonepri/refined-antigravity-acp) | 🔌 专用网关、ACP 适配器与迁移工具 | 🟢 活跃 | **88** | 23 | TypeScript | MIT | `v1.6.11` | 0天前 |
 
 ## 健康分计算标准

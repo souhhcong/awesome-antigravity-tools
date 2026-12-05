@@ -26,7 +26,7 @@ Most "awesome" lists in the AI agent space are flooded with two types of noise:
 - Directly fixes critical Antigravity bugs, OS runtime limitations, or telemetry blind spots.
 - Verified daily by our automated health audit (`scripts/health-check.py`) and backed by a single-source-of-truth JSON catalog (`data/tools.json`).
 
-> **Ecosystem Pulse**: `49` curated tools across `4` categories · `91.3k` combined GitHub stars · `49/49` active (`100.0%`) · Avg Health Score: `89.7/100` ([Full Audit](health_report.md))
+> **Ecosystem Pulse**: `49` curated tools across `4` categories · `93.2k` combined GitHub stars · `49/49` active (`100.0%`) · Avg Health Score: `89.8/100` ([Full Audit](health_report.md))
 
 ---
 
