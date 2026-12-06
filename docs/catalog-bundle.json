@@ -4,15 +4,16 @@
   "repository": "wllzhang/awesome-antigravity-tools",
   "site_url": "https://wllzhang.github.io/awesome-antigravity-tools/",
   "summary": {
-    "total_tools": 49,
+    "total_tools": 50,
     "total_categories": 4,
     "healthy_tools": 49,
-    "health_ratio_pct": 100.0,
+    "health_ratio_pct": 98.0,
     "total_stars": 94123,
     "total_forks": 9106,
     "average_health_score": 89.7,
     "by_status": {
-      "HEALTHY": 49
+      "HEALTHY": 49,
+      "UNAUDITED": 1
     },
     "by_language": [
       {
@@ -33,7 +34,7 @@
       },
       {
         "name": "Unspecified",
-        "count": 1
+        "count": 2
       },
       {
         "name": "Go",
@@ -46,16 +47,16 @@
     ],
     "by_platform": [
       {
+        "name": "macOS",
+        "count": 36
+      },
+      {
         "name": "Windows",
         "count": 35
       },
       {
-        "name": "macOS",
-        "count": 35
-      },
-      {
         "name": "Linux",
-        "count": 32
+        "count": 33
       },
       {
         "name": "Antigravity IDE",
@@ -85,7 +86,7 @@
       },
       {
         "name": "Plugin",
-        "count": 15
+        "count": 16
       },
       {
         "name": "TypeScript",
@@ -108,12 +109,12 @@
         "count": 9
       },
       {
-        "name": "JavaScript",
+        "name": "Python",
         "count": 8
       },
       {
-        "name": "Python",
-        "count": 7
+        "name": "JavaScript",
+        "count": 8
       },
       {
         "name": "Node.js",
@@ -121,6 +122,10 @@
       },
       {
         "name": "Telemetry",
+        "count": 5
+      },
+      {
+        "name": "Context",
         "count": 5
       },
       {
@@ -133,10 +138,6 @@
       },
       {
         "name": "Multi-Account",
-        "count": 4
-      },
-      {
-        "name": "Context",
         "count": 4
       }
     ]
@@ -1663,6 +1664,42 @@
         "latest_release": "v0.12.0",
         "pushed_at": "2026-12-06T07:41:10Z",
         "days_inactive": 0
+      }
+    },
+    {
+      "id": "antigravity-compaction-guard",
+      "name": "Compaction Guard",
+      "repo": "Riho-He/antigravity-compaction-guard",
+      "url": "https://github.com/Riho-He/antigravity-compaction-guard",
+      "category": "dedicated-gateways-migration",
+      "description_en": "Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned /handoff relay preventing 300k+ TTFT cliffs and 30m+ KV-cache drops, with crash-safe ConversationService reconciliation and a local log benchmark.",
+      "description_zh": "纯 Python 3.9+ 标准库零依赖上下文守护与 SHA-256 固定版本 /handoff 接力插件，在 260k/300k 首字延迟悬崖与 30 分钟缓存失效前预警，支持崩溃安全会话对账与只读本地日志自测报告卡。",
+      "exclusivity_reason_en": "Built exclusively for Google Antigravity's native plugin.json manifest, PreInvocation/SessionStart lifecycle hooks, and local ConversationService session relay.",
+      "exclusivity_reason_zh": "专为 Google Antigravity 原生 plugin.json 清单、PreInvocation/SessionStart 生命周期 Hook 与本地 ConversationService 会话接力协议打造。",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Python",
+        "Hooks",
+        "Plugin",
+        "Context",
+        "Benchmark"
+      ],
+      "added_at": "2026-12-03",
+      "install_hint": "git clone --depth 1 https://github.com/Riho-He/antigravity-compaction-guard.git ~/.gemini/config/plugins/compaction-guard",
+      "telemetry": {
+        "status": "UNAUDITED",
+        "health_score": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": null,
+        "license": null,
+        "latest_release": null,
+        "pushed_at": null,
+        "days_inactive": null
       }
     },
     {

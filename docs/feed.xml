@@ -9,6 +9,13 @@
     <lastBuildDate>Sun, 06 Dec 2026 10:00:37 +0000</lastBuildDate>
     <docs>https://github.com/wllzhang/awesome-antigravity-tools</docs>
     <item>
+      <title>Compaction Guard (Dedicated Gateways, ACP Adapters &amp; Migration Tooling)</title>
+      <link>https://github.com/Riho-He/antigravity-compaction-guard</link>
+      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-compaction-guard</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned /handoff relay preventing 300k+ TTFT cliffs and 30m+ KV-cache drops, with crash-safe ConversationService reconciliation and a local log benchmark. | Exclusivity: Built exclusively for Google Antigravity's native plugin.json manifest, PreInvocation/SessionStart lifecycle hooks, and local ConversationService session relay. | Stars: 0 | Health: N/A</description>
+    </item>
+    <item>
       <title>chuanban-antigravity-theme-patch (Platform Fixes &amp; Runtime Patches)</title>
       <link>https://github.com/Anarcadia/chuanban-antigravity-theme-patch</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=chuanban-antigravity-theme-patch</guid>
