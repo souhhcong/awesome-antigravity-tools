@@ -239,6 +239,34 @@
       "total_stars": 91335,
       "total_forks": 8936,
       "average_health_score": 89.7
+    },
+    {
+      "date": "2026-12-05",
+      "generated_at": "2026-12-05T10:20:29Z",
+      "total": 49,
+      "healthy": 49,
+      "stale": 0,
+      "very_stale": 0,
+      "archived": 0,
+      "dead": 0,
+      "health_ratio_pct": 100.0,
+      "total_stars": 93204,
+      "total_forks": 9066,
+      "average_health_score": 89.8
+    },
+    {
+      "date": "2026-12-06",
+      "generated_at": "2026-12-06T10:00:37Z",
+      "total": 49,
+      "healthy": 49,
+      "stale": 0,
+      "very_stale": 0,
+      "archived": 0,
+      "dead": 0,
+      "health_ratio_pct": 100.0,
+      "total_stars": 94123,
+      "total_forks": 9106,
+      "average_health_score": 89.7
     }
   ]
 }

@@ -1059,6 +1059,30 @@
       "added_at": "2026-12-01"
     },
     {
+      "id": "antigravity-compaction-guard",
+      "name": "Compaction Guard",
+      "repo": "Riho-He/antigravity-compaction-guard",
+      "url": "https://github.com/Riho-He/antigravity-compaction-guard",
+      "category": "dedicated-gateways-migration",
+      "description_en": "Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned /handoff relay preventing 300k+ TTFT cliffs and 30m+ KV-cache drops, with crash-safe ConversationService reconciliation and a local log benchmark.",
+      "description_zh": "纯 Python 3.9+ 标准库零依赖上下文守护与 SHA-256 固定版本 /handoff 接力插件，在 260k/300k 首字延迟悬崖与 30 分钟缓存失效前预警，支持崩溃安全会话对账与只读本地日志自测报告卡。",
+      "exclusivity_reason_en": "Built exclusively for Google Antigravity's native plugin.json manifest, PreInvocation/SessionStart lifecycle hooks, and local ConversationService session relay.",
+      "exclusivity_reason_zh": "专为 Google Antigravity 原生 plugin.json 清单、PreInvocation/SessionStart 生命周期 Hook 与本地 ConversationService 会话接力协议打造。",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Python",
+        "Hooks",
+        "Plugin",
+        "Context",
+        "Benchmark"
+      ],
+      "added_at": "2026-12-03",
+      "install_hint": "git clone --depth 1 https://github.com/Riho-He/antigravity-compaction-guard.git ~/.gemini/config/plugins/compaction-guard"
+    },
+    {
       "id": "flow2api",
       "name": "flow2api",
       "repo": "TheSmallHanCat/flow2api",
