@@ -38,6 +38,7 @@
 | [agy-market](https://github.com/azwosile/agy-market) | `HEALTHY` | **83** | 101 | JavaScript | MIT | `v2.2.0` | Windows, macOS, Linux |
 | [agy-tui](https://github.com/jswysnemc/agy-tui) | `HEALTHY` | **84** | 25 | Rust | AGPL-3.0 | `v0.3.0` | Windows, macOS, Linux |
 | [agy-meme](https://github.com/jiangnanquan/agy-meme) | `HEALTHY` | **80** | 3 | JavaScript | MIT | `v1.3.0` | Windows, macOS, Linux |
+| [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) | `UNAUDITED` | - | 0 | - | - | - | Windows, macOS, Linux |
 
 ## 🔧 Platform Fixes & Runtime Patches
 
