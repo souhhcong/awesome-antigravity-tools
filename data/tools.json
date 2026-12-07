@@ -1035,6 +1035,31 @@
       "added_at": "2026-11-26"
     },
     {
+      "id": "antigravity-mcp-doctor",
+      "name": "antigravity-mcp-doctor",
+      "repo": "devloper961-maker/antigravity-mcp-doctor",
+      "url": "https://github.com/devloper961-maker/antigravity-mcp-doctor",
+      "category": "dedicated-gateways-migration",
+      "description_en": "Zero-dependency CLI that finds every Antigravity MCP config, validates it, live-probes servers with a real initialize/tools/list handshake, and migrates Cursor, Claude and VS Code configs into mcp_config.json.",
+      "description_zh": "零依赖 CLI：定位并校验 Antigravity MCP 配置，以真实 initialize/tools/list 握手实测每个服务器，并将 Cursor、Claude 与 VS Code 配置迁移为 mcp_config.json。",
+      "exclusivity_reason_en": "Built for Antigravity's documented config paths, mcpServers schema and serverUrl transport; it validates and migrates configs for Antigravity's MCP surface rather than wrapping a generic MCP API.",
+      "exclusivity_reason_zh": "专为 Antigravity 官方配置路径、mcpServers 结构与 serverUrl 传输设计，仅针对 Antigravity 的 MCP 配置进行校验与迁移，并非通用 MCP API 封装。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Node.js",
+        "CLI",
+        "MCP",
+        "Diagnostics",
+        "Config"
+      ],
+      "added_at": "2026-12-07",
+      "install_hint": "npx github:devloper961-maker/antigravity-mcp-doctor#v0.2.0 find"
+    },
+    {
       "id": "antigravity-skill-porter",
       "name": "antigravity-skill-porter",
       "repo": "Pranav-Nexus/antigravity-skill-porter",

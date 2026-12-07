@@ -77,3 +77,4 @@
 | [antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) | `HEALTHY` | **83** | 7 | Python | MIT | `v1.0.1` | Cross-Platform |
 | [Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard) | `HEALTHY` | **83** | 4 | Python | MIT | `v1.6.0` | macOS, Linux |
 | [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) | `HEALTHY` | **83** | 1 | JavaScript | MIT | `v0.1.0` | macOS |
+| [antigravity-mcp-doctor](https://github.com/devloper961-maker/antigravity-mcp-doctor) | `UNAUDITED` | - | 0 | - | - | - | Windows, macOS, Linux |

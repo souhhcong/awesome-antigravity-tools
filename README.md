@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Curated Tools](https://img.shields.io/badge/Curated-52%20Tools-4285F4.svg)](#contents)
+[![Curated Tools](https://img.shields.io/badge/Curated-53%20Tools-4285F4.svg)](#contents)
 [![Daily Health Audit](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
 [![Repository Health](https://img.shields.io/badge/Health%20Audit-51/51%20Active%20%28100%25%29-brightgreen)](health_report.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
@@ -26,7 +26,7 @@ Most "awesome" lists in the AI agent space are flooded with two types of noise:
 - Directly fixes critical Antigravity bugs, OS runtime limitations, or telemetry blind spots.
 - Verified daily by our automated health audit (`scripts/health-check.py`) and backed by a single-source-of-truth JSON catalog (`data/tools.json`).
 
-> **Ecosystem Pulse**: `52` curated tools across `4` categories · `95.5k` combined GitHub stars · `51/51` active (`100.0%`) · Avg Health Score: `89.5/100` ([Full Audit](health_report.md))
+> **Ecosystem Pulse**: `53` curated tools across `4` categories · `95.5k` combined GitHub stars · `51/51` active (`100.0%`) · Avg Health Score: `89.5/100` ([Full Audit](health_report.md))
 
 ---
 
@@ -35,7 +35,7 @@ Most "awesome" lists in the AI agent space are flooded with two types of noise:
 - [Official CLI & SDKs (3)](#-official-cli--sdks)
 - [IDE Extensions & Cockpits (22)](#️-ide-extensions--cockpits)
 - [Platform Fixes & Runtime Patches (10)](#-platform-fixes--runtime-patches)
-- [Dedicated Gateways, ACP Adapters & Migration Tooling (17)](#-dedicated-gateways-acp-adapters--migration-tooling)
+- [Dedicated Gateways, ACP Adapters & Migration Tooling (18)](#-dedicated-gateways-acp-adapters--migration-tooling)
 - [Badge](#️-badge)
 - [Contributing](#-contributing)
 
@@ -107,6 +107,7 @@ Engineering utilities built around the official Antigravity Agent Client Protoco
 - [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - Control local Antigravity (agy) terminal and background agy acp sessions from WeCom on macOS over an outbound WebSocket connection, with session resume, attachments, model/mode switching, and tool-approval cards. `Node.js` `ACP` `WeCom` `Remote Control` `Hook Plugin`
 - [antigravity-acp](https://github.com/shubzkothekar/antigravity-acp) - Bun-powered Agent Client Protocol server for Google Antigravity's `agy` CLI featuring live streaming and session history replay. `TypeScript` `Bun` `ACP`
 - [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) - Native Google Antigravity plugin combining automatic KV prompt-cache warm-up, SQLite FTS5 context compression, live context metering, and crashed session recovery. `JavaScript` `Plugin` `MCP` `Cache` `Context`
+- [antigravity-mcp-doctor](https://github.com/devloper961-maker/antigravity-mcp-doctor) - Zero-dependency CLI that finds every Antigravity MCP config, validates it, live-probes servers with a real initialize/tools/list handshake, and migrates Cursor, Claude and VS Code configs into mcp_config.json. `Node.js` `CLI` `MCP` `Diagnostics` `Config`
 - [antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) - CLI tool specifically adapting, wrapping, and validating external skills into native Antigravity plugins with `plugin.json` and tool name mapping. `CLI` `Converter` `Plugin`
 - [astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp) - AstrBot native model provider plugin bridging the official agy acp stdio protocol with thinking levels, MCP tool calls, vision input, and a WebUI diagnostics panel. `Python` `ACP` `Provider` `AstrBot` `Web`
 - [Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard) - Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned /handoff relay preventing 300k+ TTFT cliffs and 30m+ KV-cache drops, with crash-safe ConversationService reconciliation and a local log benchmark. `Python` `Hooks` `Plugin` `Context` `Benchmark`
