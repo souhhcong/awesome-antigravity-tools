@@ -4,15 +4,16 @@
   "repository": "wllzhang/awesome-antigravity-tools",
   "site_url": "https://wllzhang.github.io/awesome-antigravity-tools/",
   "summary": {
-    "total_tools": 51,
+    "total_tools": 52,
     "total_categories": 4,
     "healthy_tools": 51,
-    "health_ratio_pct": 100.0,
+    "health_ratio_pct": 98.1,
     "total_stars": 95477,
     "total_forks": 9186,
     "average_health_score": 89.5,
     "by_status": {
-      "HEALTHY": 51
+      "HEALTHY": 51,
+      "UNAUDITED": 1
     },
     "by_language": [
       {
@@ -33,7 +34,7 @@
       },
       {
         "name": "Unspecified",
-        "count": 1
+        "count": 2
       },
       {
         "name": "Go",
@@ -58,12 +59,12 @@
         "count": 34
       },
       {
-        "name": "Antigravity IDE",
+        "name": "Cross-Platform",
         "count": 11
       },
       {
-        "name": "Cross-Platform",
-        "count": 10
+        "name": "Antigravity IDE",
+        "count": 11
       },
       {
         "name": "VS Code",
@@ -71,7 +72,7 @@
       },
       {
         "name": "Web",
-        "count": 3
+        "count": 4
       },
       {
         "name": "Mobile",
@@ -89,14 +90,14 @@
       },
       {
         "name": "TypeScript",
+        "count": 13
+      },
+      {
+        "name": "Quota",
         "count": 12
       },
       {
         "name": "CLI",
-        "count": 11
-      },
-      {
-        "name": "Quota",
         "count": 11
       },
       {
@@ -116,12 +117,12 @@
         "count": 8
       },
       {
-        "name": "Node.js",
+        "name": "Telemetry",
         "count": 6
       },
       {
-        "name": "Telemetry",
-        "count": 5
+        "name": "Node.js",
+        "count": 6
       },
       {
         "name": "Context",
@@ -874,6 +875,41 @@
         "latest_release": "v2.8.5",
         "pushed_at": "2026-11-25T22:06:27Z",
         "days_inactive": 11
+      }
+    },
+    {
+      "id": "antigravity-resets",
+      "name": "antigravity-resets",
+      "repo": "NileDD/antigravity-resets",
+      "url": "https://github.com/NileDD/antigravity-resets",
+      "category": "ide-extensions-cockpits",
+      "description_en": "Bilingual global quota reset telemetry dashboard for Google Antigravity with live stopwatch, 26-week heatmap, RSS/SVG badge, and email alerts.",
+      "description_zh": "专为 Google Antigravity 打造的全球配额重置实时遥测面板，提供正向秒表、26 周热力图、RSS/SVG 徽章与邮件重置提醒。",
+      "exclusivity_reason_en": "100% dedicated to tracking global Google Antigravity quota resets via official X signals, Cloudflare Workers AI semantic classification, and D1 telemetry.",
+      "exclusivity_reason_zh": "100% 专为 Google Antigravity 全球配额重置追踪设计，结合官方信号抓取、Workers AI 时态分类与 D1 实时遥测。",
+      "platforms": [
+        "Web",
+        "Cross-Platform"
+      ],
+      "tags": [
+        "TypeScript",
+        "Astro",
+        "Cloudflare",
+        "Quota",
+        "Telemetry"
+      ],
+      "added_at": "2026-12-07",
+      "telemetry": {
+        "status": "UNAUDITED",
+        "health_score": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": null,
+        "license": null,
+        "latest_release": null,
+        "pushed_at": null,
+        "days_inactive": null
       }
     },
     {

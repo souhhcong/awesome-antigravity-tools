@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Curated Tools](https://img.shields.io/badge/Curated-51%20Tools-4285F4.svg)](#contents)
+[![Curated Tools](https://img.shields.io/badge/Curated-52%20Tools-4285F4.svg)](#contents)
 [![Daily Health Audit](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
 [![Repository Health](https://img.shields.io/badge/Health%20Audit-51/51%20Active%20%28100%25%29-brightgreen)](health_report.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
@@ -26,14 +26,14 @@ Most "awesome" lists in the AI agent space are flooded with two types of noise:
 - Directly fixes critical Antigravity bugs, OS runtime limitations, or telemetry blind spots.
 - Verified daily by our automated health audit (`scripts/health-check.py`) and backed by a single-source-of-truth JSON catalog (`data/tools.json`).
 
-> **Ecosystem Pulse**: `51` curated tools across `4` categories · `95.5k` combined GitHub stars · `51/51` active (`100.0%`) · Avg Health Score: `89.5/100` ([Full Audit](health_report.md))
+> **Ecosystem Pulse**: `52` curated tools across `4` categories · `95.5k` combined GitHub stars · `51/51` active (`100.0%`) · Avg Health Score: `89.5/100` ([Full Audit](health_report.md))
 
 ---
 
 ## Contents
 
 - [Official CLI & SDKs (3)](#-official-cli--sdks)
-- [IDE Extensions & Cockpits (21)](#️-ide-extensions--cockpits)
+- [IDE Extensions & Cockpits (22)](#️-ide-extensions--cockpits)
 - [Platform Fixes & Runtime Patches (10)](#-platform-fixes--runtime-patches)
 - [Dedicated Gateways, ACP Adapters & Migration Tooling (17)](#-dedicated-gateways-acp-adapters--migration-tooling)
 - [Badge](#️-badge)
@@ -71,6 +71,7 @@ Extensions and desktop applications designed exclusively to monitor Antigravity 
 - [antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) - Context window and token usage dashboard for Google Antigravity 2.x tracking real-time context budgets, 5h/weekly model quotas, generation speed, and CLI history. `Desktop` `CLI` `Context` `Quota` `JavaScript`
 - [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) - Native desktop account manager and one-click switcher for Antigravity built with Tauri v2 (Rust) and React. `Desktop` `Rust` `Tauri`
 - [antigravity-panel](https://github.com/n2ns/antigravity-panel) - Quota monitor and cache manager for Google Antigravity IDE tracking Gemini, Claude, and GPT limits with usage trend analytics. `VS Code` `TypeScript` `Quota`
+- [antigravity-resets](https://github.com/NileDD/antigravity-resets) - Bilingual global quota reset telemetry dashboard for Google Antigravity with live stopwatch, 26-week heatmap, RSS/SVG badge, and email alerts. `TypeScript` `Astro` `Cloudflare` `Quota` `Telemetry`
 - [AntigravityManager](https://github.com/Draculabo/AntigravityManager) - Desktop application for managing Google accounts across Antigravity Classic, Antigravity IDE, and `agy` CLI with real-time quota views. `Desktop` `TypeScript` `Quota`
 - [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Unofficial Node.js status line for Antigravity CLI (agy) showing model, git, context and quota bars, plus optional live tools, subagents, and todos from the session transcript. `JavaScript` `CLI` `Statusline` `Quota` `HUD`
 - [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) - Optical UI suite for Google Antigravity Desktop featuring WebGL2 prism themes, damped-spring motion, a 512K context vial, reasoning slider, and pixel mascots. `Desktop` `UI` `WebGL2` `Plugin` `JavaScript`

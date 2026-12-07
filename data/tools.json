@@ -509,6 +509,29 @@
       "install_hint": "Install VSIX from GitHub Releases or VS Code Marketplace"
     },
     {
+      "id": "antigravity-resets",
+      "name": "antigravity-resets",
+      "repo": "NileDD/antigravity-resets",
+      "url": "https://github.com/NileDD/antigravity-resets",
+      "category": "ide-extensions-cockpits",
+      "description_en": "Bilingual global quota reset telemetry dashboard for Google Antigravity with live stopwatch, 26-week heatmap, RSS/SVG badge, and email alerts.",
+      "description_zh": "专为 Google Antigravity 打造的全球配额重置实时遥测面板，提供正向秒表、26 周热力图、RSS/SVG 徽章与邮件重置提醒。",
+      "exclusivity_reason_en": "100% dedicated to tracking global Google Antigravity quota resets via official X signals, Cloudflare Workers AI semantic classification, and D1 telemetry.",
+      "exclusivity_reason_zh": "100% 专为 Google Antigravity 全球配额重置追踪设计，结合官方信号抓取、Workers AI 时态分类与 D1 实时遥测。",
+      "platforms": [
+        "Web",
+        "Cross-Platform"
+      ],
+      "tags": [
+        "TypeScript",
+        "Astro",
+        "Cloudflare",
+        "Quota",
+        "Telemetry"
+      ],
+      "added_at": "2026-12-07"
+    },
+    {
       "id": "draculabo-antigravity-manager",
       "name": "AntigravityManager",
       "repo": "Draculabo/AntigravityManager",

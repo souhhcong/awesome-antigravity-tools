@@ -9,6 +9,13 @@
     <lastBuildDate>Mon, 07 Dec 2026 11:07:45 +0000</lastBuildDate>
     <docs>https://github.com/wllzhang/awesome-antigravity-tools</docs>
     <item>
+      <title>antigravity-resets (IDE Extensions &amp; Cockpits)</title>
+      <link>https://github.com/NileDD/antigravity-resets</link>
+      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-resets</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Bilingual global quota reset telemetry dashboard for Google Antigravity with live stopwatch, 26-week heatmap, RSS/SVG badge, and email alerts. | Exclusivity: 100% dedicated to tracking global Google Antigravity quota resets via official X signals, Cloudflare Workers AI semantic classification, and D1 telemetry. | Stars: 0 | Health: N/A</description>
+    </item>
+    <item>
       <title>gravity-hud (IDE Extensions &amp; Cockpits)</title>
       <link>https://github.com/sb1733831438-maker/gravity-hud</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=gravity-hud</guid>
