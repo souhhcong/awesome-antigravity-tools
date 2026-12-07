@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh-CN.md)
-[![收录工具数](https://img.shields.io/badge/精选收录-51%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
+[![收录工具数](https://img.shields.io/badge/精选收录-52%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
 [![每日健康巡检](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
 [![巡检状态](https://img.shields.io/badge/巡检状态-51/51%20%E6%B4%BB%E8%B7%83%20%28100%25%29-brightgreen)](health_report.zh-CN.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
@@ -26,7 +26,7 @@
 - 正面攻克 Antigravity 运行时的特定缺陷、系统级死锁或配额盲区；
 - 由统一数据源 `data/tools.json` 驱动，每日自动执行健康度与活性巡检（`scripts/health-check.py`）。
 
-> **生态脉搏**：共收录 `51` 款专有工具（`4` 个分类）· 合计 `95.5k` Stars · `51/51` 活跃（`100.0%`）· 平均健康分：`89.5/100`（[完整巡检报告](health_report.zh-CN.md)）
+> **生态脉搏**：共收录 `52` 款专有工具（`4` 个分类）· 合计 `95.5k` Stars · `51/51` 活跃（`100.0%`）· 平均健康分：`89.5/100`（[完整巡检报告](health_report.zh-CN.md)）
 
 ---
 
@@ -35,7 +35,7 @@
 - [🚀 官方 CLI 与开发套件 (3)](#-官方-cli-与开发套件)
 - [🖥️ IDE 扩展与专属控制台 (21)](#️-ide-扩展与专属控制台)
 - [🔧 平台补丁与底层运行时修复 (10)](#-平台补丁与底层运行时修复)
-- [🔌 专用网关、ACP 适配器与迁移工具 (17)](#-专用网关acp-适配器与迁移工具)
+- [🔌 专用网关、ACP 适配器与迁移工具 (18)](#-专用网关acp-适配器与迁移工具)
 - [🏷️ 项目徽章 (Badge)](#️-项目徽章-badge)
 - [🤝 参与贡献](#-参与贡献)
 
@@ -106,6 +106,7 @@
 - [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - macOS 守护进程与生命周期 Hook 插件，通过企微智能机器人长连接（无需公网服务器）在手机企业微信遥控本机 Antigravity (agy) 终端会话与后台 agy acp 会话，支持会话切换与历史恢复、附件投递、模型/权限模式切换、工具审批卡片与产物回传。 `Node.js` `ACP` `WeCom` `Remote Control` `Hook Plugin`
 - [antigravity-acp](https://github.com/shubzkothekar/antigravity-acp) - 基于 Bun 构建的 Google Antigravity `agy` CLI ACP 服务端，支持实时流式输出与会话历史回放。 `TypeScript` `Bun` `ACP`
 - [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) - Google Antigravity 原生性能优化插件，集成 KV 提示词缓存自动预热保活、FTS5 上下文降噪、实时上下文监控与崩溃会话恢复。 `JavaScript` `Plugin` `MCP` `Cache` `Context`
+- [antigravity-mcp-doctor](https://github.com/devloper961-maker/antigravity-mcp-doctor) - 零依赖 CLI：定位并校验 Antigravity MCP 配置，以真实 initialize/tools/list 握手实测每个服务器，并将 Cursor、Claude 与 VS Code 配置迁移为 mcp_config.json。 `Node.js` `CLI` `MCP` `Diagnostics` `Config`
 - [antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) - 专门用于将外部技能代码适配并打包为规范 Antigravity 原生插件（自动补全 `plugin.json` 与生命周期配置）的转换脚手架。 `CLI` `Converter` `Plugin`
 - [astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp) - 将官方 agy acp stdio 协议接入 AstrBot 的原生模型提供商插件，支持思考档位、MCP 工具调用、图像输入与 WebUI 运行监控面板。 `Python` `ACP` `Provider` `AstrBot` `Web`
 - [Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard) - 纯 Python 3.9+ 标准库零依赖上下文守护与 SHA-256 固定版本 /handoff 接力插件，在 260k/300k 首字延迟悬崖与 30 分钟缓存失效前预警，支持崩溃安全会话对账与只读本地日志自测报告卡。 `Python` `Hooks` `Plugin` `Context` `Benchmark`

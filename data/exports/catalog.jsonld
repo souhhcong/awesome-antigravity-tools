@@ -4,7 +4,7 @@
   "name": "Awesome Antigravity Tools",
   "description": "Strictly curated directory of 100% Google Antigravity-exclusive engineering tools, IDE extensions, runtime hotfixes, and ACP gateways.",
   "url": "https://github.com/wllzhang/awesome-antigravity-tools",
-  "numberOfItems": 51,
+  "numberOfItems": 52,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -531,6 +531,19 @@
       "position": 41,
       "item": {
         "@type": "SoftwareApplication",
+        "name": "antigravity-mcp-doctor",
+        "url": "https://github.com/devloper961-maker/antigravity-mcp-doctor",
+        "applicationCategory": "Dedicated Gateways, ACP Adapters & Migration Tooling",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "Zero-dependency CLI that finds every Antigravity MCP config, validates it, live-probes servers with a real initialize/tools/list handshake, and migrates Cursor, Claude and VS Code configs into mcp_config.json.",
+        "keywords": "Node.js, CLI, MCP, Diagnostics, Config"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "item": {
+        "@type": "SoftwareApplication",
         "name": "antigravity-skill-porter",
         "url": "https://github.com/Pranav-Nexus/antigravity-skill-porter",
         "applicationCategory": "Dedicated Gateways, ACP Adapters & Migration Tooling",
@@ -541,7 +554,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 42,
+      "position": 43,
       "item": {
         "@type": "SoftwareApplication",
         "name": "astrbot_plugin_antigravity_acp",
@@ -554,7 +567,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 43,
+      "position": 44,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Compaction Guard",
@@ -567,7 +580,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 44,
+      "position": 45,
       "item": {
         "@type": "SoftwareApplication",
         "name": "flow2api",
@@ -580,7 +593,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 45,
+      "position": 46,
       "item": {
         "@type": "SoftwareApplication",
         "name": "liftgate",
@@ -593,7 +606,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 46,
+      "position": 47,
       "item": {
         "@type": "SoftwareApplication",
         "name": "opencode-antigravity-acp",
@@ -606,7 +619,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 47,
+      "position": 48,
       "item": {
         "@type": "SoftwareApplication",
         "name": "paseo-agy-acp",
@@ -619,7 +632,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 48,
+      "position": 49,
       "item": {
         "@type": "SoftwareApplication",
         "name": "paseo-antigravity",
@@ -632,7 +645,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 49,
+      "position": 50,
       "item": {
         "@type": "SoftwareApplication",
         "name": "pi-antigravity-acp-provider",
@@ -645,7 +658,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 50,
+      "position": 51,
       "item": {
         "@type": "SoftwareApplication",
         "name": "porta",
@@ -658,7 +671,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 51,
+      "position": 52,
       "item": {
         "@type": "SoftwareApplication",
         "name": "refined-antigravity-acp",

@@ -4,15 +4,16 @@
   "repository": "wllzhang/awesome-antigravity-tools",
   "site_url": "https://wllzhang.github.io/awesome-antigravity-tools/",
   "summary": {
-    "total_tools": 51,
+    "total_tools": 52,
     "total_categories": 4,
     "healthy_tools": 51,
-    "health_ratio_pct": 100.0,
+    "health_ratio_pct": 98.1,
     "total_stars": 95477,
     "total_forks": 9186,
     "average_health_score": 89.5,
     "by_status": {
-      "HEALTHY": 51
+      "HEALTHY": 51,
+      "UNAUDITED": 1
     },
     "by_language": [
       {
@@ -33,7 +34,7 @@
       },
       {
         "name": "Unspecified",
-        "count": 1
+        "count": 2
       },
       {
         "name": "Go",
@@ -47,15 +48,15 @@
     "by_platform": [
       {
         "name": "macOS",
-        "count": 37
+        "count": 38
       },
       {
         "name": "Windows",
-        "count": 36
+        "count": 37
       },
       {
         "name": "Linux",
-        "count": 34
+        "count": 35
       },
       {
         "name": "Antigravity IDE",
@@ -88,12 +89,12 @@
         "count": 16
       },
       {
-        "name": "TypeScript",
+        "name": "CLI",
         "count": 12
       },
       {
-        "name": "CLI",
-        "count": 11
+        "name": "TypeScript",
+        "count": 12
       },
       {
         "name": "Quota",
@@ -117,7 +118,7 @@
       },
       {
         "name": "Node.js",
-        "count": 6
+        "count": 7
       },
       {
         "name": "Telemetry",
@@ -128,16 +129,16 @@
         "count": 5
       },
       {
+        "name": "MCP",
+        "count": 5
+      },
+      {
         "name": "Rust",
         "count": 5
       },
       {
         "name": "Patch",
         "count": 5
-      },
-      {
-        "name": "Multi-Account",
-        "count": 4
       }
     ]
   },
@@ -1629,6 +1630,43 @@
         "latest_release": "v1.21.2",
         "pushed_at": "2026-12-07T10:06:45Z",
         "days_inactive": 0
+      }
+    },
+    {
+      "id": "antigravity-mcp-doctor",
+      "name": "antigravity-mcp-doctor",
+      "repo": "devloper961-maker/antigravity-mcp-doctor",
+      "url": "https://github.com/devloper961-maker/antigravity-mcp-doctor",
+      "category": "dedicated-gateways-migration",
+      "description_en": "Zero-dependency CLI that finds every Antigravity MCP config, validates it, live-probes servers with a real initialize/tools/list handshake, and migrates Cursor, Claude and VS Code configs into mcp_config.json.",
+      "description_zh": "零依赖 CLI：定位并校验 Antigravity MCP 配置，以真实 initialize/tools/list 握手实测每个服务器，并将 Cursor、Claude 与 VS Code 配置迁移为 mcp_config.json。",
+      "exclusivity_reason_en": "Built for Antigravity's documented config paths, mcpServers schema and serverUrl transport; it validates and migrates configs for Antigravity's MCP surface rather than wrapping a generic MCP API.",
+      "exclusivity_reason_zh": "专为 Antigravity 官方配置路径、mcpServers 结构与 serverUrl 传输设计，仅针对 Antigravity 的 MCP 配置进行校验与迁移，并非通用 MCP API 封装。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Node.js",
+        "CLI",
+        "MCP",
+        "Diagnostics",
+        "Config"
+      ],
+      "added_at": "2026-12-07",
+      "install_hint": "npx github:devloper961-maker/antigravity-mcp-doctor#v0.2.0 find",
+      "telemetry": {
+        "status": "UNAUDITED",
+        "health_score": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": null,
+        "license": null,
+        "latest_release": null,
+        "pushed_at": null,
+        "days_inactive": null
       }
     },
     {

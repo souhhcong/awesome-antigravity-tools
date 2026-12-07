@@ -9,6 +9,13 @@
     <lastBuildDate>Mon, 07 Dec 2026 11:07:45 +0000</lastBuildDate>
     <docs>https://github.com/wllzhang/awesome-antigravity-tools</docs>
     <item>
+      <title>antigravity-mcp-doctor (Dedicated Gateways, ACP Adapters &amp; Migration Tooling)</title>
+      <link>https://github.com/devloper961-maker/antigravity-mcp-doctor</link>
+      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-mcp-doctor</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Zero-dependency CLI that finds every Antigravity MCP config, validates it, live-probes servers with a real initialize/tools/list handshake, and migrates Cursor, Claude and VS Code configs into mcp_config.json. | Exclusivity: Built for Antigravity's documented config paths, mcpServers schema and serverUrl transport; it validates and migrates configs for Antigravity's MCP surface rather than wrapping a generic MCP API. | Stars: 0 | Health: N/A</description>
+    </item>
+    <item>
       <title>gravity-hud (IDE Extensions &amp; Cockpits)</title>
       <link>https://github.com/sb1733831438-maker/gravity-hud</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=gravity-hud</guid>
