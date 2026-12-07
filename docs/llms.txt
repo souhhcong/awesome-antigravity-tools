@@ -6,7 +6,7 @@
 - **Interactive Explorer**: https://wllzhang.github.io/awesome-antigravity-tools/
 - **Machine-Readable Bundle**: https://wllzhang.github.io/awesome-antigravity-tools/catalog-bundle.json
 - **RSS Feed**: https://wllzhang.github.io/awesome-antigravity-tools/feed.xml
-- **Ecosystem Pulse**: 52 tools across 4 categories | 95,477 combined stars | 51/52 active (98.1%) | Avg Health Score: 89.5/100
+- **Ecosystem Pulse**: 53 tools across 4 categories | 95,477 combined stars | 51/53 active (96.2%) | Avg Health Score: 89.5/100
 
 ## Official CLI & SDKs (3)
 
@@ -19,7 +19,7 @@ First-party command-line harnesses, SDKs, and official plugins maintained by Goo
 - [robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) (`google-deepmind/robotics-antigravity-plugin` | HEALTHY 94/100 | ★528 | Linux, macOS, Cross-Platform): Official Google DeepMind Antigravity plugin suite providing Python tooling and workflows for MuJoCo simulation and real-world agentic robotics. Exclusivity: First-party Google DeepMind repository packaged specifically around Antigravity's native plugins.json specification. Tags: Official, DeepMind, Python, Robotics, Plugin.
   - Install: `Clone repository and register via Antigravity plugins configuration per README`
 
-## IDE Extensions & Cockpits (21)
+## IDE Extensions & Cockpits (22)
 
 Extensions and desktop applications designed exclusively to monitor Antigravity model quotas, manage accounts, and provide HUD telemetry.
 
@@ -65,6 +65,7 @@ Extensions and desktop applications designed exclusively to monitor Antigravity 
   - Install: `git clone https://github.com/jiangnanquan/agy-meme && cd agy-meme && ./install.sh`
 - [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) (`sb1733831438-maker/gravity-hud` | HEALTHY 83/100 | ★1 | Windows, macOS, Linux): Unofficial Node.js status line for Antigravity CLI (agy) showing model, git, context and quota bars, plus optional live tools, subagents, and todos from the session transcript. Exclusivity: Built solely as a custom statusLine command for Google Antigravity CLI (agy); it reads agy's status-line JSON and session transcript, and is not a multi-agent tool. Tags: JavaScript, CLI, Statusline, Quota, HUD.
   - Install: `npx github:sb1733831438-maker/gravity-hud install`
+- [antigravity-resets](https://github.com/NileDD/antigravity-resets) (`NileDD/antigravity-resets` | UNAUDITED N/A | ★0 | Web, Cross-Platform): Bilingual global quota reset telemetry dashboard for Google Antigravity with live stopwatch, 26-week heatmap, RSS/SVG badge, and email alerts. Exclusivity: 100% dedicated to tracking global Google Antigravity quota resets via official X signals, Cloudflare Workers AI semantic classification, and D1 telemetry. Tags: TypeScript, Astro, Cloudflare, Quota, Telemetry.
 
 ## Platform Fixes & Runtime Patches (10)
 
