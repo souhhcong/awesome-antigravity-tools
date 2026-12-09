@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Curated Tools](https://img.shields.io/badge/Curated-53%20Tools-4285F4.svg)](#contents)
+[![Curated Tools](https://img.shields.io/badge/Curated-54%20Tools-4285F4.svg)](#contents)
 [![Daily Health Audit](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
 [![Repository Health](https://img.shields.io/badge/Health%20Audit-53/53%20Active%20%28100%25%29-brightgreen)](health_report.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
@@ -26,14 +26,14 @@ Most "awesome" lists in the AI agent space are flooded with two types of noise:
 - Directly fixes critical Antigravity bugs, OS runtime limitations, or telemetry blind spots.
 - Verified daily by our automated health audit (`scripts/health-check.py`) and backed by a single-source-of-truth JSON catalog (`data/tools.json`).
 
-> **Ecosystem Pulse**: `53` curated tools across `4` categories · `97.0k` combined GitHub stars · `53/53` active (`100.0%`) · Avg Health Score: `89.0/100` ([Full Audit](health_report.md))
+> **Ecosystem Pulse**: `54` curated tools across `4` categories · `97.0k` combined GitHub stars · `53/53` active (`100.0%`) · Avg Health Score: `89.0/100` ([Full Audit](health_report.md))
 
 ---
 
 ## Contents
 
 - [Official CLI & SDKs (3)](#-official-cli--sdks)
-- [IDE Extensions & Cockpits (22)](#️-ide-extensions--cockpits)
+- [IDE Extensions & Cockpits (23)](#️-ide-extensions--cockpits)
 - [Platform Fixes & Runtime Patches (10)](#-platform-fixes--runtime-patches)
 - [Dedicated Gateways, ACP Adapters & Migration Tooling (18)](#-dedicated-gateways-acp-adapters--migration-tooling)
 - [Badge](#️-badge)
@@ -67,6 +67,7 @@ Extensions and desktop applications designed exclusively to monitor Antigravity 
 - [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) - Native workbench enhancement plugin for Antigravity 2.0 adding compact layout typography, phase summaries, context and cache telemetry, session branching, and zh-CN UI. `Desktop` `Plugin` `UX` `Telemetry` `JavaScript`
 - [agy-switch](https://github.com/anglee0323/agy-switch) - Cross-platform Tauri desktop app, tray widget, and CLI synchronizing Antigravity accounts, quota-based smart switching, and token analytics across Desktop, CLI, and IDE. `Rust` `Tauri` `CLI` `Multi-Account` `Quota`
 - [agy-tui](https://github.com/jswysnemc/agy-tui) - Rust terminal TUI frontend for the official agy acp CLI featuring update_steps tracking, ask_question drawers, transcript.jsonl subagent monitoring, and theme customization. `Rust` `TUI` `ACP` `Terminal` `CLI`
+- [Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Antigravity Desktop 2.0, CLI, and IDE context monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, and a 4-tab agy TUI, using 0 extra LLM tokens. `Plugin` `CLI` `Context` `Telemetry` `Statusline`
 - [antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) - Desktop 2.0 enhancement plugin for Google Antigravity adding Codex light/dark themes, local SFNT font selection, 5h/7d quota HUD, 2,100+ Chinese UI translations, and live session telemetry via CDP. `Desktop` `Theme` `Localization` `Quota` `CDP`
 - [antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) - Context window and token usage dashboard for Google Antigravity 2.x tracking real-time context budgets, 5h/weekly model quotas, generation speed, and CLI history. `Desktop` `CLI` `Context` `Quota` `JavaScript`
 - [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) - Native desktop account manager and one-click switcher for Antigravity built with Tauri v2 (Rust) and React. `Desktop` `Rust` `Tauri`

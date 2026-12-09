@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh-CN.md)
-[![收录工具数](https://img.shields.io/badge/精选收录-53%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
+[![收录工具数](https://img.shields.io/badge/精选收录-54%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
 [![每日健康巡检](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
 [![巡检状态](https://img.shields.io/badge/巡检状态-53/53%20%E6%B4%BB%E8%B7%83%20%28100%25%29-brightgreen)](health_report.zh-CN.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
@@ -26,14 +26,14 @@
 - 正面攻克 Antigravity 运行时的特定缺陷、系统级死锁或配额盲区；
 - 由统一数据源 `data/tools.json` 驱动，每日自动执行健康度与活性巡检（`scripts/health-check.py`）。
 
-> **生态脉搏**：共收录 `53` 款专有工具（`4` 个分类）· 合计 `97.0k` Stars · `53/53` 活跃（`100.0%`）· 平均健康分：`89.0/100`（[完整巡检报告](health_report.zh-CN.md)）
+> **生态脉搏**：共收录 `54` 款专有工具（`4` 个分类）· 合计 `97.0k` Stars · `53/53` 活跃（`100.0%`）· 平均健康分：`89.0/100`（[完整巡检报告](health_report.zh-CN.md)）
 
 ---
 
 ## 目录
 
 - [🚀 官方 CLI 与开发套件 (3)](#-官方-cli-与开发套件)
-- [🖥️ IDE 扩展与专属控制台 (22)](#️-ide-扩展与专属控制台)
+- [🖥️ IDE 扩展与专属控制台 (23)](#️-ide-扩展与专属控制台)
 - [🔧 平台补丁与底层运行时修复 (10)](#-平台补丁与底层运行时修复)
 - [🔌 专用网关、ACP 适配器与迁移工具 (18)](#-专用网关acp-适配器与迁移工具)
 - [🏷️ 项目徽章 (Badge)](#️-项目徽章-badge)
@@ -67,6 +67,7 @@
 - [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) - Antigravity 2.0 原生工作台增强插件，集成紧凑排版与阶段汇报、上下文与缓存监控、会话分支、本地用量面板及中文界面。 `Desktop` `Plugin` `UX` `Telemetry` `JavaScript`
 - [agy-switch](https://github.com/anglee0323/agy-switch) - 跨平台 Antigravity 多客户端账号切换与用量统计工具（桌面端、系统托盘与终端 CLI），支持桌面 App、`agy` CLI、IDE 与 VS Code 扩展凭据同步及低额度智能切号。 `Rust` `Tauri` `CLI` `Multi-Account` `Quota`
 - [agy-tui](https://github.com/jswysnemc/agy-tui) - 基于 Rust 的官方 agy acp 终端 TUI 前端，提供 update_steps 追踪、ask_question 抽屉、transcript.jsonl 子代理监控与多套主题配色。 `Rust` `TUI` `ACP` `Terminal` `CLI`
+- [Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - 面向 Antigravity Desktop 2.0、CLI 与 IDE 的上下文监控：10 类 Token 拆分、缓存命中率与未命中原因、自学习压缩阈值、会话成本与配额、4 标签页 agy TUI，默认遥测零额外 LLM Token。 `Plugin` `CLI` `Context` `Telemetry` `Statusline`
 - [antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) - 基于本地 CDP 注入的 Google Antigravity Desktop 2.0 增强插件，提供 Codex 昼夜主题、本机字体切换、5h/7d 模型额度面板、2100+ 中文汉化与实时会话统计。 `Desktop` `Theme` `Localization` `Quota` `CDP`
 - [antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) - 面向 Google Antigravity 2.x 的对话上下文与用量看板，支持实时上下文预算、5h/周模型额度圆环、生成速度与桌面/CLI 历史统计。 `Desktop` `CLI` `Context` `Quota` `JavaScript`
 - [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) - 基于 Rust (Tauri v2) + React 构建的桌面级 Antigravity 账号管理与一键切换工具。 `Desktop` `Rust` `Tauri`

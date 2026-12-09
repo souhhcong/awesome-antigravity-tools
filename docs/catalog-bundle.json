@@ -4,15 +4,16 @@
   "repository": "wllzhang/awesome-antigravity-tools",
   "site_url": "https://wllzhang.github.io/awesome-antigravity-tools/",
   "summary": {
-    "total_tools": 53,
+    "total_tools": 54,
     "total_categories": 4,
     "healthy_tools": 53,
-    "health_ratio_pct": 100.0,
+    "health_ratio_pct": 98.1,
     "total_stars": 97000,
     "total_forks": 9261,
     "average_health_score": 89.0,
     "by_status": {
-      "HEALTHY": 53
+      "HEALTHY": 53,
+      "UNAUDITED": 1
     },
     "by_language": [
       {
@@ -33,7 +34,7 @@
       },
       {
         "name": "Unspecified",
-        "count": 1
+        "count": 2
       },
       {
         "name": "Go",
@@ -51,22 +52,22 @@
     "by_platform": [
       {
         "name": "macOS",
-        "count": 38
+        "count": 39
       },
       {
         "name": "Windows",
-        "count": 37
+        "count": 38
       },
       {
         "name": "Linux",
-        "count": 35
-      },
-      {
-        "name": "Cross-Platform",
-        "count": 11
+        "count": 36
       },
       {
         "name": "Antigravity IDE",
+        "count": 12
+      },
+      {
+        "name": "Cross-Platform",
         "count": 11
       },
       {
@@ -84,20 +85,20 @@
     ],
     "top_tags": [
       {
+        "name": "Plugin",
+        "count": 17
+      },
+      {
         "name": "Desktop",
         "count": 17
       },
       {
-        "name": "Plugin",
-        "count": 16
+        "name": "CLI",
+        "count": 13
       },
       {
         "name": "TypeScript",
         "count": 13
-      },
-      {
-        "name": "CLI",
-        "count": 12
       },
       {
         "name": "Quota",
@@ -120,16 +121,16 @@
         "count": 8
       },
       {
+        "name": "Telemetry",
+        "count": 7
+      },
+      {
         "name": "Node.js",
         "count": 7
       },
       {
-        "name": "Telemetry",
-        "count": 6
-      },
-      {
         "name": "Context",
-        "count": 5
+        "count": 6
       },
       {
         "name": "MCP",
@@ -732,6 +733,44 @@
         "latest_release": "v0.3.0",
         "pushed_at": "2026-12-04T23:13:06Z",
         "days_inactive": 3
+      }
+    },
+    {
+      "id": "antigravity-context-intelligence",
+      "name": "Antigravity Context Intelligence",
+      "repo": "souhhcong/antigravity-context-intelligence",
+      "url": "https://github.com/souhhcong/antigravity-context-intelligence",
+      "category": "ide-extensions-cockpits",
+      "description_en": "Antigravity Desktop 2.0, CLI, and IDE context monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, and a 4-tab agy TUI, using 0 extra LLM tokens.",
+      "description_zh": "面向 Antigravity Desktop 2.0、CLI 与 IDE 的上下文监控：10 类 Token 拆分、缓存命中率与未命中原因、自学习压缩阈值、会话成本与配额、4 标签页 agy TUI，默认遥测零额外 LLM Token。",
+      "exclusivity_reason_en": "Ships an Antigravity plugin.json UI sidecar with skills and hooks, an agy CLI statusLine and TUI, and an Antigravity IDE extension, all reading local Antigravity session data.",
+      "exclusivity_reason_zh": "提供 Antigravity 原生 plugin.json 侧边插件（含技能与 Hooks）、agy CLI 状态栏与 TUI，以及 Antigravity IDE 扩展，均读取本地 Antigravity 会话数据。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "Plugin",
+        "CLI",
+        "Context",
+        "Telemetry",
+        "Statusline"
+      ],
+      "added_at": "2026-12-09",
+      "install_hint": "agy plugin install https://github.com/souhhcong/antigravity-context-intelligence",
+      "telemetry": {
+        "status": "UNAUDITED",
+        "health_score": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": null,
+        "license": null,
+        "latest_release": null,
+        "pushed_at": null,
+        "days_inactive": null
       }
     },
     {

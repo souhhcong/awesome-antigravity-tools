@@ -9,6 +9,13 @@
     <lastBuildDate>Tue, 08 Dec 2026 12:55:32 +0000</lastBuildDate>
     <docs>https://github.com/wllzhang/awesome-antigravity-tools</docs>
     <item>
+      <title>Antigravity Context Intelligence (IDE Extensions &amp; Cockpits)</title>
+      <link>https://github.com/souhhcong/antigravity-context-intelligence</link>
+      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-context-intelligence</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Antigravity Desktop 2.0, CLI, and IDE context monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, and a 4-tab agy TUI, using 0 extra LLM tokens. | Exclusivity: Ships an Antigravity plugin.json UI sidecar with skills and hooks, an agy CLI statusLine and TUI, and an Antigravity IDE extension, all reading local Antigravity session data. | Stars: 0 | Health: N/A</description>
+    </item>
+    <item>
       <title>antigravity-resets (IDE Extensions &amp; Cockpits)</title>
       <link>https://github.com/NileDD/antigravity-resets</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-resets</guid>

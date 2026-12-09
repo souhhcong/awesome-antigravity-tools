@@ -411,6 +411,32 @@
       "added_at": "2026-12-01"
     },
     {
+      "id": "antigravity-context-intelligence",
+      "name": "Antigravity Context Intelligence",
+      "repo": "souhhcong/antigravity-context-intelligence",
+      "url": "https://github.com/souhhcong/antigravity-context-intelligence",
+      "category": "ide-extensions-cockpits",
+      "description_en": "Antigravity Desktop 2.0, CLI, and IDE context monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, and a 4-tab agy TUI, using 0 extra LLM tokens.",
+      "description_zh": "面向 Antigravity Desktop 2.0、CLI 与 IDE 的上下文监控：10 类 Token 拆分、缓存命中率与未命中原因、自学习压缩阈值、会话成本与配额、4 标签页 agy TUI，默认遥测零额外 LLM Token。",
+      "exclusivity_reason_en": "Ships an Antigravity plugin.json UI sidecar with skills and hooks, an agy CLI statusLine and TUI, and an Antigravity IDE extension, all reading local Antigravity session data.",
+      "exclusivity_reason_zh": "提供 Antigravity 原生 plugin.json 侧边插件（含技能与 Hooks）、agy CLI 状态栏与 TUI，以及 Antigravity IDE 扩展，均读取本地 Antigravity 会话数据。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "Plugin",
+        "CLI",
+        "Context",
+        "Telemetry",
+        "Statusline"
+      ],
+      "added_at": "2026-12-09",
+      "install_hint": "agy plugin install https://github.com/souhhcong/antigravity-context-intelligence"
+    },
+    {
       "id": "antigravity-codex-theme",
       "name": "antigravity-codex-theme",
       "repo": "nkjDSLcvanv/antigravity-codex-theme",
